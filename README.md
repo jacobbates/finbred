@@ -54,7 +54,7 @@ Every Run is a 30-Day audit. Each day consists of 3 phases:
 
 You'll start with an empty tank and a shuffled Bucket of starter specimens. Press **Go Fish!** to draw fish one by one to the tank.
 
-Many Fish possess **Traits** that can effect the tank in various ways. You'll need to learn them and be strategic about every choice you make to control the chaos.
+Many Fish possess **Traits** that can affect the tank in various ways. You'll need to learn them and be strategic about every choice you make to control the chaos.
 
 ### 2 - THE BIOSCAN SCORE
 
@@ -121,7 +121,7 @@ Located in the Hatchery, the Incubator lets you play god with company assets. Se
 - **Tank Janitor:** **x1** Omega Fish Target. _Find your feet as you get inducted._
 - **Bucket Biologist:** **x2** Omega Fish Target. _Working your way up the company ladder._
 - **Genome Analyst:** **x3** Omega Fish Target. _The balanced difficulty to test real skill._
-- **Finnebriated:** **x4** Omega Fish Target. _Recommended only for those drinking the tank water._
+- **Finebriated:** **x4** Omega Fish Target. _Recommended only for those drinking the tank water._
 
 > **Unscientific Advice:** The targeted number of Omega Fish for your run can be met with _any combination_ of specimens. E.g. three distinctly different fish, or three of the same kind, should you choose.
 
@@ -188,7 +188,7 @@ Select your starting bucket and Hatchery pool:
 | **Fish-Bones**       | A lethal ecosystem focused on asset liquidation and localized necromancy. Dead fish can be resources. That's just recycling, really. Starting Bucket: 3 Gruppy, 1 Moorless Idler, 1 Dullphin, 4 Krub, 1 Flatflesh. Pool: Krub, Snool, Piranaah, Menta Ray, Ghostfin, Krubfrog, Wormbie, Flatflesh, Octoplus, Great Byte. |
 | **Neon-Nights**      | A volatile tank poisoned by no-good-punk Bettamax fish, eating seeds as a pastime activity. Deploy Bufferfish to survive the toxicity of our city. Pool: Goldfin, Neotet, Bettamax, Bufferfish, Shrump, Starefish, Anglerphish, Flatflesh + Krakpot, Sundisc.                                                            |
 | **Funny-Fish**       | A legally distinct collection of lab assets. Pat them. Stare at them longingly. Pool: Goldfin, Krub, Gagfish, Blu-Tang, Moorless Idler, Extrovurtle, Starefish, Bufferfish, Shrump, Skimhorse, Menta Ray, Great Byte.                                                                                                    |
-| **Salmon-Run**       | The Slamon are migrating, and bringing uninvited guests against company policy. Starting Bucket: 10 Slamon. Pool: Slamon, Snool, Bufferfish, Gulpleco, Labster, Shrump, Piranaah, Great Byte.                                                                                                                            |
+| **Slamon-Run**       | The Slamon are migrating, and bringing uninvited guests against company policy. Starting Bucket: 10 Slamon. Pool: Slamon, Snool, Bufferfish, Gulpleco, Labster, Shrump, Piranaah, Great Byte.                                                                                                                            |
 | **Three-Will**       | When overweight Orculls attempt to jump suspiciously low marine walls... Starting Bucket: 4 Thumphead, 4 Goldfin, 2 Labster. Pool: Goldfin, Thumphead, Labster, Gulpleco, Skimhorse, Ghostfin, Zeal, Dullphin, Blu-Tang, Orcull.                                                                                         |
 
 ### Seeded Runs
@@ -228,7 +228,7 @@ All fish, their cost, base daily yields, ammonia contribution, and special abili
 | <img src="sprites/f_shrimp.svg" width="32">      | **Shrump**         | 4    | -   | +?  | -   | Thrives in dirty water. Ammonia = profit?             | [Scavenger](#traits-and-abilities)                                        |
 | <img src="sprites/f_turtle.svg" width="32">      | **Extrovurtle**    | 5    | +?  | -   | -   | Eggs for every Mediocre Goldfin in the tank.          | [Socialite](#traits-and-abilities)                                        |
 | <img src="sprites/f_nutria.svg" width="32">      | **Neutorino**      | 5    | +1  | +2  | +1  | Cheeky rascal. Burrows back to Bucket on demand.      | [Burrower](#traits-and-abilities) ⚡                                      |
-| <img src="sprites/f_ammonite.svg" width="32">    | **Gammanite**      | 6    | +2  | -1  | -   | An omniscient gaze. Peek before you fish.             | [Foresight](#traits-and-abilities) ⚡                                     |
+| <img src="sprites/f_ammonite.svg" width="32">    | **Gammanite**      | 6    | +2  | -1  | -   | An omniscient gaze. Peek before you fish.             | [Foresighted](#traits-and-abilities) ⚡                                   |
 | <img src="sprites/f_angler.svg" width="32">      | **Anglerphish**    | 6    | +2  | -   | -   | Lures a non-toxic fish from your Bucket.              | [Lurer](#traits-and-abilities) ⚡                                         |
 | <img src="sprites/f_betta.svg" width="32">       | **Bettamax**       | 6    | -   | +4  | +1  | Luxe Science lover and hot mess. Betta be careful.    | -                                                                         |
 | <img src="sprites/f_seahorse.svg" width="32">    | **Skimhorse**      | 6    | +?  | +?  | -   | Bets on a mate. What could go wrong?                  | [Jockey](#traits-and-abilities)                                           |
@@ -259,7 +259,7 @@ All fish, their cost, base daily yields, ammonia contribution, and special abili
 
 ### Ω Omega Fish _(Win Condition)_
 
-Omega Fish are the rarest and most expensive entries. You need **3 in the tank simultaneously** to win. They have no deck limit.
+Omega Fish are the rarest and most expensive entries. Secure your Threat Level's **Omega Fish target (x1–x4) in the tank simultaneously** to win. They have no deck limit.
 
 |                                                 | Fish           | 💰  | 🥚  | 🧪  | ☣️  | Description                                   | Ability                                                                 |
 | ----------------------------------------------- | -------------- | --- | --- | --- | --- | --------------------------------------------- | ----------------------------------------------------------------------- |
@@ -308,19 +308,19 @@ Omega Fish are the rarest and most expensive entries. You need **3 in the tank s
 | **Lurer** ⚡         | Lures a random ammonia-free fish from your Bucket into the tank.                                                                                                                         |
 | **Matriarch**        | +2 Science per Mediocre Gruppy in the tank at end-of-day.                                                                                                                                |
 | **Migrator**         | Summons a random Transient Fish whenever it enters the tank. Transient Fish are temporary and do not return to your Bucket.                                                              |
-| **Necromancer** ⚡   | Resurrects all corpses as random transient fish. No corpses? The caster implodes. Transient fish do not return to your Bucket                                                            |
+| **Necromancer** ⚡   | Resurrects all corpses as random transient fish. No corpses? The caster implodes. Transient fish do not return to your Bucket.                                                           |
 | **Oceanographer** ⚡ | Choose any common fish to instantly summon as transient (excludes undiscovered). Transient fish do not return to your Bucket.                                                            |
 | **Oversized**        | Takes up 2 tank slots. Worth the space?                                                                                                                                                  |
 | **Poisonous**        | Poisons a random tank occupant when fished. The victim expires after a few more draws.                                                                                                   |
 | **Poker** ⚡         | Target a fish to poke it out of the tank. It returns to your Bucket.                                                                                                                     |
 | **Predator**         | Devours a random tank occupant when fished. Victims return to your Bucket next day.                                                                                                      |
 | **Researcher** ⚡    | Search your Bucket and choose a common fish to draw.                                                                                                                                     |
-| **Rivalrous**        | Will attack a rival Mbrawla, or any fish with the Rivalry trait, as it enters the tank.                                                                                                  |
-| **Rockpooler**       | +1 Egg for each Finbred offspring in the tank that has the Rockpool trait. Applied at end-of-day scoring.                                                                                |
+| **Rivalrous**        | Will attack a rival Mbrawla, or any fish with the Rivalrous trait, as it enters the tank.                                                                                                |
+| **Rockpooler**       | +1 Egg for each Finbred offspring in the tank that has the Rockpooler trait. Applied at end-of-day scoring.                                                                              |
 | **Scavenger**        | Earns +2 Science per ammonia at end-of-day. Loves a dirty tank.                                                                                                                          |
 | **Shredder** ⚡      | Target a non-toxic fish to permanently destroy it and remove it from your Bucket. Leaves a corpse behind.                                                                                |
-| **Socialite**        | +1 Eggs per Mediocre Goldfin in the tank at end-of-day.                                                                                                                                  |
-| **Stinger** ⚡       | Target a fish to instantly yield its score. The target can still scores at end-of-day.                                                                                                   |
+| **Socialite**        | +1 Egg per Mediocre Goldfin in the tank at end-of-day.                                                                                                                                   |
+| **Stinger** ⚡       | Target a fish to instantly yield its score. The target can still score at end-of-day.                                                                                                    |
 | **Suctionist**       | Clears all ammonia when fished into the tank.                                                                                                                                            |
 | **Synchronist**      | Pulls the next fish from your Bucket when fished into the tank.                                                                                                                          |
 | **Telekinetic** ⚡   | Target a fish to re-trigger its entry effect. Used on self or Omega Fish... minds are blown.                                                                                             |
