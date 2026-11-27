@@ -65,11 +65,11 @@
             }
         </script>
 
-        <link rel="preload" href="finbred.min.js?v=1795698281285" as="script" />
+        <link rel="preload" href="finbred.min.js?v=1795785473410" as="script" />
 
         <link rel="stylesheet" href="vendors/bootstrap.min.css" />
 
-        <link rel="stylesheet" href="finbred.min.css?v=1795698281285" />
+        <link rel="stylesheet" href="finbred.min.css?v=1795785473410" />
     </head>
 
     <body class="bg-ink">
@@ -374,6 +374,33 @@
                     <div class="small text-muted body"></div>
                 </div>
             </div>
+        </template>
+
+        <template id="tmpl-win-prompt">
+            <div class="ui-difficulty-container mb-3 text-center" data-slot="difficulty-container">
+                <span class="fw-bold text-celadon font-monospace">Threat Level:</span><br />
+                <div class="ui-difficulty-selector d-flex align-items-center justify-content-center gap-2 mb-4">
+                    <button type="button" class="btn btn-sm btn-retro-secondary ui-difficulty-btn" id="diff-prev">
+                        <div class="ui-svg-inline" data-slot="diff-prev-icon"></div>
+                    </button>
+                    <div class="ui-difficulty-box font-monospace text-ink px-3 py-1">
+                        <span class="text-ink" data-slot="diff-label"></span>
+                    </div>
+                    <button type="button" class="btn btn-sm btn-retro-secondary ui-difficulty-btn" id="diff-next">
+                        <div class="ui-svg-inline" data-slot="diff-next-icon"></div>
+                    </button>
+                </div>
+            </div>
+            <span class="fw-bold text-celadon font-monospace">Win Condition:</span><br />
+            <span class="fw-bold text-pulse" data-slot="win-count"></span>
+            <div class="ui-svg-inline text-omega" data-slot="omega-icon"></div>
+            <span class="text-omega font-monospace text-uppercase">Omega</span> Specimen.
+            <br />
+            <em class="text-muted">Collect and Bioscan on the same day.</em>
+            <br /><br />
+            <span class="fw-bold text-celadon font-monospace">Audit Deadline:</span>
+            <span class="fw-bold text-pulse" data-slot="max-days"></span> Days.
+            <hr />
         </template>
 
         <div class="modal" id="modal-settings" tabindex="-1">
@@ -1233,7 +1260,7 @@
         <script src="vendors/chart.umd.min.js"></script>
         <script src="vendors/howler.min.js"></script>
         <script src="vendors/ZzFXMicro.min.js"></script>
-        <script src="finbred.min.js?v=1795698281285"></script>
+        <script src="finbred.min.js?v=1795785473410"></script>
         <script>
             if ("serviceWorker" in navigator) {
                 window.addEventListener("load", () => {
