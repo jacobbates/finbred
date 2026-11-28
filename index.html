@@ -65,11 +65,11 @@
             }
         </script>
 
-        <link rel="preload" href="finbred.min.js?v=1795785473410" as="script" />
+        <link rel="preload" href="finbred.min.js?v=1795858396793" as="script" />
 
         <link rel="stylesheet" href="vendors/bootstrap.min.css" />
 
-        <link rel="stylesheet" href="finbred.min.css?v=1795785473410" />
+        <link rel="stylesheet" href="finbred.min.css?v=1795858396793" />
     </head>
 
     <body class="bg-ink">
@@ -78,7 +78,7 @@
             <div class="loader-bar-track d-none">
                 <div id="loader-bar" class="loader-bar-fill"></div>
             </div>
-            <div id="loader-status" class="loader-status">Initializing...</div>
+            <div id="loader-status" class="loader-status" data-i18n="ui.loader.initializing">Initializing...</div>
         </div>
 
         <div id="game-app" class="container-fluid p-0 d-flex flex-column" style="display: none !important">
@@ -107,7 +107,7 @@
                     <div class="setup-dither setup-dither-4"></div>
                     <div class="setup-dither setup-dither-murk"></div>
                 </div>
-                <div class="alpha-ribbon">OPEN ALPHA</div>
+                <div class="alpha-ribbon" data-i18n="ui.setup.open_alpha">OPEN ALPHA</div>
                 <div class="d-flex flex-column align-items-center mb-1">
                     <div id="hero-carousel">
                         <div id="setup-logo-icon" class="mb-1 hero-logo-svg"></div>
@@ -128,44 +128,44 @@
                         <li class="nav-item" role="presentation">
                             <button class="nav-link active uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-setup-modes" type="button">
                                 <div class="ui-svg-nav tab-icon" id="tab-icon-setup-modes"></div>
-                                <span class="tab-label">Modes</span>
+                                <span class="tab-label" data-i18n="ui.setup.tab_modes">Modes</span>
                             </button>
                         </li>
                         <li class="nav-item" role="presentation">
                             <button class="nav-link uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-setup-challenges" type="button" id="tab-btn-challenges">
                                 <div class="ui-svg-nav tab-icon" id="tab-icon-setup-challenges"></div>
-                                <span class="tab-label">Challenges</span>
+                                <span class="tab-label" data-i18n="ui.setup.tab_challenges">Challenges</span>
                             </button>
                         </li>
                         <li class="nav-item" role="presentation">
                             <button class="nav-link uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-setup-custom" type="button" id="tab-btn-custom">
                                 <div class="ui-svg-nav tab-icon" id="tab-icon-setup-custom"></div>
-                                <span class="tab-label">Custom</span>
+                                <span class="tab-label" data-i18n="ui.setup.tab_custom">Custom</span>
                             </button>
                         </li>
                     </ul>
                     <div class="card-retro setup-card">
                         <div id="setup-resume-container" class="d-none text-center">
-                            <h5 class="fw-bold text-ink uppercase-tracking mb-3">Run in Progress</h5>
+                            <h5 class="fw-bold text-ink uppercase-tracking mb-3" data-i18n="ui.setup.run_in_progress">Run in Progress</h5>
                             <div class="font-monospace text-ink small mb-1">
-                                Mode:
+                                <span data-i18n="ui.setup.label_mode">Mode:</span>
                                 <span id="resume-mode" class="text-info fw-bold">-</span>
                             </div>
                             <div class="font-monospace text-ink small mb-1">
-                                Day:
+                                <span data-i18n="ui.setup.label_day">Day:</span>
                                 <span id="resume-day" class="text-info fw-bold">-</span>
                             </div>
                             <div id="resume-depth-row" class="font-monospace text-ink small mb-1 d-none">
-                                Depth:
+                                <span data-i18n="ui.setup.label_depth">Depth:</span>
                                 <span id="resume-depth" class="text-info fw-bold">-</span>
                             </div>
                             <div class="font-monospace text-ink small mb-3">
-                                Seed:
+                                <span data-i18n="ui.setup.label_seed">Seed:</span>
                                 <span id="resume-seed" class="text-info fw-bold">-</span>
                             </div>
                             <div class="d-grid gap-3">
-                                <button id="btn-resume-run" class="btn btn-retro-primary btn-lg fw-bold py-3" data-action="resumeRun">RESUME RUN</button>
-                                <button id="btn-abandon-run" class="btn btn-retro-danger fw-bold" data-action="abandonRun">ABANDON RUN</button>
+                                <button id="btn-resume-run" class="btn btn-retro-primary btn-lg fw-bold py-3" data-action="resumeRun" data-i18n="ui.setup.resume_run">RESUME RUN</button>
+                                <button id="btn-abandon-run" class="btn btn-retro-danger fw-bold" data-action="abandonRun" data-i18n="ui.setup.abandon_run">ABANDON RUN</button>
                             </div>
                         </div>
                         <div id="setup-new-container">
@@ -181,7 +181,7 @@
                                 </div>
 
                                 <div class="tab-pane fade" id="tab-setup-challenges">
-                                    <div class="fw-bold text-celadon-dark uppercase-tracking mb-3">Exotic Reef Challenges</div>
+                                    <div class="fw-bold text-celadon-dark uppercase-tracking mb-3" data-i18n="ui.setup.exotic_challenges_heading">Exotic Reef Challenges</div>
                                     <div id="setup-challenge-scroll" class="setup-challenge-scroll">
                                         <div id="setup-challenge-grid" class="setup-challenge-grid"></div>
                                     </div>
@@ -192,25 +192,25 @@
                                     <div class="setup-mode-btn active setup-purple mb-3" style="pointer-events: none">
                                         <div class="mode-icon ui-svg-control" id="custom-mode-icon"></div>
                                         <div class="mode-info">
-                                            <span class="mode-name">Seeded-Swim</span>
-                                            <span class="mode-tagline">Replay an archived experiment.</span>
+                                            <span class="mode-name" data-i18n="scenario.seededswim.name">Seeded-Swim</span>
+                                            <span class="mode-tagline" data-i18n="scenario.seededswim.tagline">Replay an archived experiment.</span>
                                         </div>
                                         <div class="mode-indicator"></div>
                                     </div>
                                     <div id="seed-input-group" class="mb-4">
-                                        <label for="input-seed" class="form-label fw-bold text-ink small uppercase-tracking">Enter Seed</label>
+                                        <label for="input-seed" class="form-label fw-bold text-ink small uppercase-tracking" data-i18n="ui.setup.enter_seed">Enter Seed</label>
                                         <div class="d-flex gap-2 align-items-stretch">
                                             <div class="retro-select-wrapper flex-grow-1">
                                                 <input type="number" id="input-seed" class="retro-select fw-bold font-monospace text-center" min="100000" max="999999" placeholder="000000" />
                                             </div>
-                                            <button id="btn-dice-seed" class="btn btn-retro-info d-flex align-items-center justify-content-center" data-tooltip="Random Seed" style="width: 44px">
+                                            <button id="btn-dice-seed" class="btn btn-retro-info d-flex align-items-center justify-content-center" data-tooltip="Random Seed" data-i18n-tooltip="ui.setup.random_seed_tooltip" style="width: 44px">
                                                 <div id="btn-dice-seed-icon" class="ui-svg-inline"></div>
                                             </button>
                                         </div>
                                         <div id="seed-parity-hint" class="small mt-2 fst-italic">
-                                            <span id="seed-hint-draft">Even = Draft-Pool</span>
+                                            <span id="seed-hint-draft" data-i18n="ui.setup.seed_hint_draft">Even = Draft-Pool</span>
                                             /
-                                            <span id="seed-hint-rogue">Odd = Rogue-Sea</span>
+                                            <span id="seed-hint-rogue" data-i18n="ui.setup.seed_hint_rogue">Odd = Rogue-Sea</span>
                                         </div>
                                     </div>
                                 </div>
@@ -219,9 +219,9 @@
                             <div class="d-grid mt-3">
                                 <button id="btn-start-game" class="btn btn-retro-primary btn-lg btn-pulse fw-bold py-3 d-flex justify-content-center align-items-center gap-2" data-action="startGame">
                                     <div id="btn-start-icon" class="ui-svg-inline"></div>
-                                    START RUN
+                                    <span data-i18n="ui.setup.start_run">START RUN</span>
                                 </button>
-                                <button id="btn-skip-tutorial" class="btn btn-retro-danger fw-bold mt-3 d-none" data-action="confirmSkipTutorial">SKIP INDUCTION</button>
+                                <button id="btn-skip-tutorial" class="btn btn-retro-danger fw-bold mt-3 d-none" data-action="confirmSkipTutorial" data-i18n="ui.setup.skip_induction">SKIP INDUCTION</button>
                             </div>
                         </div>
                     </div>
@@ -237,7 +237,7 @@
                 <div class="stats-bar border-bottom-ink uppercase-tracking">
                     <div class="ui-container stats-grid">
                         <div class="stats-left">
-                            <div class="stat-item text-egg" data-tooltip="Stashed Eggs / Max Eggs">
+                            <div class="stat-item text-egg" data-tooltip="Stashed Eggs / Max Eggs" data-i18n-tooltip="ui.hud.eggs_tooltip">
                                 <div id="stat-egg-icon" class="ui-svg-inline"></div>
                                 <span data-ui="eggs">0</span>
                                 <span class="text-muted">
@@ -245,7 +245,7 @@
                                     <span data-ui="max-eggs"></span>
                                 </span>
                             </div>
-                            <div class="stat-item text-science" data-tooltip="Stashed Science / Max Science">
+                            <div class="stat-item text-science" data-tooltip="Stashed Science / Max Science" data-i18n-tooltip="ui.hud.science_tooltip">
                                 <div id="stat-science-icon" class="ui-svg-inline"></div>
                                 <span data-ui="science">0</span>
                                 <span class="text-muted">
@@ -255,32 +255,32 @@
                             </div>
                         </div>
                         <div class="stats-center">
-                            <div class="stat-item text-ink" data-tooltip-title="Days Remaining" data-tooltip="Collect Omega Fish before time runs out!">
+                            <div class="stat-item text-ink" data-tooltip-title="Days Remaining" data-i18n-tooltip-title="ui.hud.days_remaining_title" data-tooltip="Collect Omega Fish before time runs out!" data-i18n-tooltip="ui.hud.days_remaining_tooltip">
                                 <div id="stat-day-icon" class="ui-svg-inline text-graph"></div>
-                                <span class="d-none d-sm-inline">DAY</span>
+                                <span class="d-none d-sm-inline" data-i18n="ui.hud.day_label">DAY</span>
                                 <span data-ui="day">1</span>
                                 <span class="stat-denom text-muted">
                                     <span class="slash">/</span>
                                     <span data-ui="max-days"></span>
                                 </span>
                             </div>
-                            <button id="btn-weather-popover" class="stat-item text-weather p-0 weather-btn-hide" title="Weather" style="background: none; border: none; box-shadow: none" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" data-bs-content="Clear Skies.">
+                            <button id="btn-weather-popover" class="stat-item text-weather p-0 weather-btn-hide" title="Weather" data-i18n-title="ui.hud.weather_title" style="background: none; border: none; box-shadow: none" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" data-bs-content="Clear Skies.">
                                 <div id="stat-weather-icon" class="ui-svg-inline"></div>
                             </button>
-                            <button id="btn-depths-popover" class="stat-item text-depths p-0 depths-btn-hide" title="Depths" style="background: none; border: none; box-shadow: none" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" data-bs-content="">
+                            <button id="btn-depths-popover" class="stat-item text-depths p-0 depths-btn-hide" title="Depths" data-i18n-title="ui.hud.depths_title" style="background: none; border: none; box-shadow: none" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" data-bs-content="">
                                 <div id="stat-depths-icon" class="ui-svg-inline"></div>
                                 <span id="stat-depths-level" class="d-none d-md-inline"></span>
                             </button>
                         </div>
 
                         <div class="stats-right">
-                            <div id="stat-capacity" class="stat-item text-ink" data-tooltip-title="Tank Capacity" data-tooltip="Expand to increase the max number of fish your tank can hold.">
+                            <div id="stat-capacity" class="stat-item text-ink" data-tooltip-title="Tank Capacity" data-i18n-tooltip-title="ui.hud.tank_capacity_title" data-tooltip="Expand to increase the max number of fish your tank can hold." data-i18n-tooltip="ui.hud.tank_capacity_tooltip">
                                 <div id="stat-capacity-icon" class="ui-svg-inline text-graph"></div>
                                 <span data-ui="capacity">0</span>
                                 <span class="slash">/</span>
                                 <span data-ui="max-capacity">5</span>
                             </div>
-                            <div id="badge-ammonia" class="badge bg-success rounded-pill border-ink d-flex align-items-center gap-1" data-tooltip="Ammonia Meter">
+                            <div id="badge-ammonia" class="badge bg-success rounded-pill border-ink d-flex align-items-center gap-1" data-tooltip="Ammonia Meter" data-i18n-tooltip="ui.hud.ammonia_meter_tooltip">
                                 <div id="stat-ammonia-icon" class="ui-svg-inline"></div>
                                 <span data-ui="ammonia">0</span>
                                 <span class="slash">/</span>
@@ -322,7 +322,7 @@
                         </div>
                     </div>
                     <div id="target-overlay" class="d-none">
-                        <div class="target-msg mb-3 shadow-hard">SELECT A FISH</div>
+                        <div class="target-msg mb-3 shadow-hard" data-i18n="ui.hud.select_a_fish">SELECT A FISH</div>
                     </div>
                     <div id="bioscan-overlay" class="d-none">
                         <div class="bioscan-line bioscan-line-a"></div>
@@ -337,11 +337,11 @@
                         </button>
                         <button id="btn-end-day" class="btn btn-retro-secondary flex-grow-1 fw-bold d-flex justify-content-center align-items-center gap-2" data-action="endDay">
                             <div id="btn-endday-icon" class="ui-svg-control"></div>
-                            END DAY
+                            <span data-i18n="ui.hud.end_day">END DAY</span>
                         </button>
                         <button id="btn-go-fish" class="btn btn-retro-primary flex-grow-1 fw-bold py-3 d-flex justify-content-center align-items-center gap-2" data-action="goFish">
                             <div id="btn-hook-icon" class="ui-svg-control"></div>
-                            GO FISH!
+                            <span data-i18n="ui.hud.go_fish">GO FISH!</span>
                         </button>
                     </div>
                 </div>
@@ -378,7 +378,7 @@
 
         <template id="tmpl-win-prompt">
             <div class="ui-difficulty-container mb-3 text-center" data-slot="difficulty-container">
-                <span class="fw-bold text-celadon font-monospace">Threat Level:</span><br />
+                <span class="fw-bold text-celadon font-monospace" data-i18n="ui.modals.threat_level">Threat Level:</span><br />
                 <div class="ui-difficulty-selector d-flex align-items-center justify-content-center gap-2 mb-4">
                     <button type="button" class="btn btn-sm btn-retro-secondary ui-difficulty-btn" id="diff-prev">
                         <div class="ui-svg-inline" data-slot="diff-prev-icon"></div>
@@ -391,15 +391,13 @@
                     </button>
                 </div>
             </div>
-            <span class="fw-bold text-celadon font-monospace">Win Condition:</span><br />
-            <span class="fw-bold text-pulse" data-slot="win-count"></span>
-            <div class="ui-svg-inline text-omega" data-slot="omega-icon"></div>
-            <span class="text-omega font-monospace text-uppercase">Omega</span> Specimen.
+            <span class="fw-bold text-celadon font-monospace" data-i18n="ui.modals.win_condition">Win Condition:</span><br />
+            <span data-slot="win-target">x1 Omega Specimen.</span>
             <br />
-            <em class="text-muted">Collect and Bioscan on the same day.</em>
+            <em class="text-muted" data-i18n="ui.modals.win_collect_hint">Collect and Bioscan on the same day.</em>
             <br /><br />
-            <span class="fw-bold text-celadon font-monospace">Audit Deadline:</span>
-            <span class="fw-bold text-pulse" data-slot="max-days"></span> Days.
+            <span class="fw-bold text-celadon font-monospace" data-i18n="ui.modals.audit_deadline">Audit Deadline:</span>
+            <span data-slot="audit-deadline-days">10 Days.</span>
             <hr />
         </template>
 
@@ -411,25 +409,25 @@
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link active text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-av" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-av"></div>
-                                    <span class="tab-label">A/V</span>
+                                    <span class="tab-label" data-i18n="ui.settings.tab_av">A/V</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-gameplay" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-gameplay"></div>
-                                    <span class="tab-label">Game</span>
+                                    <span class="tab-label" data-i18n="ui.settings.tab_game">Game</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-info" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-info"></div>
-                                    <span class="tab-label">Info</span>
+                                    <span class="tab-label" data-i18n="ui.settings.tab_info">Info</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-data" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-data"></div>
-                                    <span class="tab-label">Data</span>
+                                    <span class="tab-label" data-i18n="ui.settings.tab_data">Data</span>
                                 </button>
                             </li>
                         </ul>
@@ -438,105 +436,111 @@
                     <div class="modal-body bg-paper p-0">
                         <div class="tab-content">
                             <div class="tab-pane fade show active p-3" id="tab-settings-av">
-                                <div class="settings-heading">Master</div>
+                                <div class="settings-heading" data-i18n="ui.settings.heading_master">Master</div>
                                 <div class="form-check form-switch mb-3">
                                     <input class="form-check-input" type="checkbox" id="input-audio-toggle" />
                                     <label class="form-check-label text-ink fw-semibold d-flex align-items-center gap-2" for="input-audio-toggle">
                                         <div id="settings-audio-icon" class="ui-svg-inline"></div>
-                                        Mute All Audio
+                                        <span data-i18n="ui.settings.mute_audio">Mute All Audio</span>
                                     </label>
                                 </div>
-                                <div class="settings-heading mt-4">Volume</div>
+                                <div class="settings-heading mt-4" data-i18n="ui.settings.heading_volume">Volume</div>
                                 <div class="mb-3">
                                     <div class="settings-vol-header">
-                                        <label>Music</label>
+                                        <label data-i18n="ui.settings.music">Music</label>
                                         <span id="label-music-vol">60</span>
                                     </div>
                                     <input type="range" class="form-range retro-range" id="input-music-vol" min="0" max="100" value="60" />
                                 </div>
                                 <div class="mb-3">
                                     <div class="settings-vol-header">
-                                        <label>Sound Effects</label>
+                                        <label data-i18n="ui.settings.sfx">Sound Effects</label>
                                         <span id="label-sfx-vol">80</span>
                                     </div>
                                     <input type="range" class="form-range retro-range" id="input-sfx-vol" min="0" max="100" value="80" />
                                 </div>
-                                <div class="settings-heading mt-4">Visual</div>
+                                <div class="settings-heading mt-4" data-i18n="ui.settings.heading_visual">Visual</div>
                                 <div class="form-check form-switch">
                                     <input class="form-check-input" type="checkbox" id="input-crt-toggle" />
-                                    <label class="form-check-label text-ink fw-semibold" for="input-crt-toggle">Enable CRT Filter</label>
+                                    <label class="form-check-label text-ink fw-semibold" for="input-crt-toggle" data-i18n="ui.settings.enable_crt">Enable CRT Filter</label>
                                 </div>
-                                <div class="text-muted small font-monospace mt-2">Applies a retro scanline overlay effect</div>
+                                <div class="text-muted small font-monospace mt-2" data-i18n="ui.settings.crt_desc">Applies a retro scanline overlay effect</div>
                                 <div class="form-check form-switch mt-3">
                                     <input class="form-check-input" type="checkbox" id="input-seed-overlay-toggle" />
-                                    <label class="form-check-label text-ink fw-semibold" for="input-seed-overlay-toggle">Display Seed # in Header</label>
+                                    <label class="form-check-label text-ink fw-semibold" for="input-seed-overlay-toggle" data-i18n="ui.settings.display_seed">Display Seed # in Header</label>
                                 </div>
-                                <div class="text-muted small font-monospace mb-3">Shows the current Seed number in GUI header during a run. Disable to hide.</div>
+                                <div class="text-muted small font-monospace mb-3" data-i18n="ui.settings.display_seed_desc">Shows the current Seed number in GUI header during a run. Disable to hide.</div>
                             </div>
                             <div class="tab-pane fade p-3" id="tab-settings-gameplay">
-                                <div class="settings-heading">Prompts</div>
-                                <div class="form-check form-switch mt-3">
-                                    <input class="form-check-input" type="checkbox" id="input-tips-toggle" checked />
-                                    <label class="form-check-label text-ink fw-semibold" for="input-tips-toggle">Show Tutorial Tips</label>
-                                </div>
-                                <div class="text-muted small font-monospace mb-3">
-                                    Show first-encounter tips for new mechanics.
-                                    <br />
-                                    Toggle to reset seen tips.
+                                <div class="settings-heading" data-i18n="ui.settings.heading_language">Language</div>
+                                <div class="retro-select-wrapper mb-3">
+                                    <select id="input-language" class="retro-select" aria-label="Language" data-i18n-aria-label="ui.settings.heading_language"></select>
+                                    <div id="select-language-arrow" class="select-arrow ui-svg-inline"></div>
                                 </div>
 
-                                <div class="settings-heading mt-4">Mechanics</div>
+                                <div class="settings-heading mt-4" data-i18n="ui.settings.heading_prompts">Prompts</div>
+                                <div class="form-check form-switch mt-3">
+                                    <input class="form-check-input" type="checkbox" id="input-tips-toggle" checked />
+                                    <label class="form-check-label text-ink fw-semibold" for="input-tips-toggle" data-i18n="ui.settings.show_tips">Show Tutorial Tips</label>
+                                </div>
+                                <div class="text-muted small font-monospace mb-3">
+                                    <span data-i18n="ui.settings.tips_desc_1">Show first-encounter tips for new mechanics.</span>
+                                    <br />
+                                    <span data-i18n="ui.settings.tips_desc_2">Toggle to reset seen tips.</span>
+                                </div>
+
+                                <div class="settings-heading mt-4" data-i18n="ui.settings.heading_mechanics">Mechanics</div>
                                 <div class="form-check form-switch mt-3">
                                     <input class="form-check-input" type="checkbox" id="input-draw-cooldown-toggle" />
-                                    <label class="form-check-label text-ink fw-semibold" for="input-draw-cooldown-toggle">Disable Go Fish! Cooldown</label>
+                                    <label class="form-check-label text-ink fw-semibold" for="input-draw-cooldown-toggle" data-i18n="ui.settings.disable_cooldown">Disable Go Fish! Cooldown</label>
                                 </div>
-                                <div class="text-muted small font-monospace mb-3">Removes delay between draws for experienced players.</div>
+                                <div class="text-muted small font-monospace mb-3" data-i18n="ui.settings.cooldown_desc">Removes delay between draws for experienced players.</div>
                                 <div class="form-check form-switch mt-3">
                                     <input class="form-check-input" type="checkbox" id="input-disable-toasts-toggle" />
-                                    <label class="form-check-label text-ink fw-semibold" for="input-disable-toasts-toggle">Disable Toast Notifications</label>
+                                    <label class="form-check-label text-ink fw-semibold" for="input-disable-toasts-toggle" data-i18n="ui.settings.disable_toasts">Disable Toast Notifications</label>
                                 </div>
-                                <div class="text-muted small font-monospace mb-3">Suppresses pop-up toast notifications during gameplay.</div>
+                                <div class="text-muted small font-monospace mb-3" data-i18n="ui.settings.toasts_desc">Suppresses pop-up toast notifications during gameplay.</div>
                             </div>
                             <div class="tab-pane fade p-3" id="tab-settings-info">
-                                <div class="settings-heading mt-3">Content Disclaimer</div>
-                                <p class="text-ink text-muted font-monospace small">Finbred is in active development. Alpha and playtest builds may contain placeholder content and assets for prototyping.</p>
+                                <div class="settings-heading mt-3" data-i18n="ui.settings.heading_disclaimer">Content Disclaimer</div>
+                                <p class="text-ink text-muted font-monospace small" data-i18n="ui.settings.disclaimer_body">Finbred is in active development. Alpha and playtest builds may contain placeholder content and assets for prototyping.</p>
                                 
-                                <div class="settings-heading mt-4">Support &amp; Contribute</div>
-                                <p class="text-ink text-muted font-monospace small pb-3">
+                                <div class="settings-heading mt-4" data-i18n="ui.settings.heading_support">Support &amp; Contribute</div>
+                                <p class="text-ink text-muted font-monospace small pb-3" data-i18n="ui.settings.support_thanks">
                                     Thank you for playing Finbred!
                                 </p>
                                 <a href="https://www.reddit.com/r/Finbred/" target="_blank" rel="noopener noreferrer" class="btn btn-retro-secondary btn-sm w-100 fw-bold mb-3">
                                     <div id="btn-feedback-icon" class="ui-svg-inline"></div>
-                                    SHARE FEEDBACK
+                                    <span data-i18n="ui.settings.share_feedback">SHARE FEEDBACK</span>
                                 </a>
                                 <a href="https://www.buymeacoffee.com/jacobbates" target="_blank" rel="noopener noreferrer" class="btn btn-retro-secondary btn-sm w-100 fw-bold mb-3">
                                     <div id="btn-donate-icon" class="ui-svg-inline"></div>
-                                    BUY A COFFEE
+                                    <span data-i18n="ui.settings.buy_coffee">BUY A COFFEE</span>
                                 </a>
                                 <button type="button" class="btn btn-retro-secondary btn-sm w-100 fw-bold mb-3" data-action="openCredits">
                                     <div id="btn-credits-icon" class="ui-svg-inline"></div>
-                                    VIEW CREDITS
+                                    <span data-i18n="ui.settings.view_credits">VIEW CREDITS</span>
                                 </button>
                                 <div class="settings-heading mt-3"></div>
-                                <p class="text-celadon font-monospace small text-center pb-2">Proudly developed in Naarm, Australia, on the traditional lands of the Kulin Nation.</p>
+                                <p class="text-celadon font-monospace small text-center pb-2" data-i18n="ui.settings.land_acknowledgement">Proudly developed in Naarm, Australia, on the traditional lands of the Kulin Nation.</p>
                             </div>
                             <div class="tab-pane fade p-3" id="tab-settings-data">
-                                <div class="settings-heading">Data Analytics</div>
+                                <div class="settings-heading" data-i18n="ui.settings.heading_analytics">Data Analytics</div>
                                 <div class="form-check form-switch mt-3">
                                     <input class="form-check-input" type="checkbox" id="input-share-data" checked />
-                                    <label class="form-check-label text-ink fw-semibold" for="input-share-data">Share Anonymous Run Data</label>
+                                    <label class="form-check-label text-ink fw-semibold" for="input-share-data" data-i18n="ui.settings.share_data">Share Anonymous Run Data</label>
                                 </div>
-                                <div class="text-muted small font-monospace mb-3">Help balance the game! Share anonymous run metadata used to improve gameplay. No personal info or tracking cookies. Opt-out anytime to fish off the grid.</div>
+                                <div class="text-muted small font-monospace mb-3" data-i18n="ui.settings.share_data_desc">Help balance the game! Share anonymous run metadata used to improve gameplay. No personal info or tracking cookies. Opt-out anytime to fish off the grid.</div>
 
                                 <div class="settings-heading mt-4">
-                                    Local Save Data
-                                    <span class="text-danger">(Danger Zone)</span>
+                                    <span data-i18n="ui.settings.heading_save_data">Local Save Data</span>
+                                    <span class="text-danger" data-i18n="ui.settings.danger_zone">(Danger Zone)</span>
                                 </div>
                                 <div class="form-check form-switch">
                                     <input class="form-check-input" type="checkbox" id="input-clear-storage" data-action="confirmClearStorage" />
-                                    <label class="form-check-label fw-semibold" for="input-clear-storage">Clear Local Storage &amp; Game Data</label>
+                                    <label class="form-check-label fw-semibold" for="input-clear-storage" data-i18n="ui.settings.clear_storage">Clear Local Storage &amp; Game Data</label>
                                 </div>
-                                <div class="text-muted small font-monospace mt-1">
+                                <div class="text-muted small font-monospace mt-1" data-i18n-rich="ui.settings.clear_storage_warning">
                                     <span class="text-danger fw-bold">WARNING:</span>
                                     Resets ALL settings, progress &amp; player statistics. This action cannot be undone and will delete ALL locally stored game data.
                                 </div>
@@ -546,9 +550,9 @@
                     <div class="modal-footer bg-paper d-flex justify-content-between border-top-ink">
                         <button id="btn-restart" class="btn btn-retro-danger d-flex align-items-center gap-2" data-action="restartGame">
                             <div id="btn-restart-icon" class="ui-svg-inline"></div>
-                            New Run
+                            <span data-i18n="ui.settings.new_run">New Run</span>
                         </button>
-                        <button type="button" class="btn btn-retro-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-retro-secondary" data-bs-dismiss="modal" data-i18n="ui.common.close">Close</button>
                     </div>
                 </div>
             </div>
@@ -560,7 +564,7 @@
                     <div class="modal-header bg-retro-dark text-white">
                         <div class="d-flex align-items-center gap-2">
                             <div id="modal-credits-icon" class="ui-svg-inline text-white"></div>
-                            <h5 class="modal-title font-monospace fw-bold uppercase-tracking m-0">Credits &amp; Attributions</h5>
+                            <h5 class="modal-title font-monospace fw-bold uppercase-tracking m-0" data-i18n="ui.credits.title">Credits &amp; Attributions</h5>
                         </div>
                         <button type="button" class="btn-close btn-close-white" data-action="closeCredits"></button>
                     </div>
@@ -569,11 +573,11 @@
                             
                             <div class="fw-bold">Finbred</div>
                             <p class="small font-monospace mb-3">
-                                Finbred is developed by Jacob Bates. <br/>
-                                Copyright (c) 2026. All Rights Reserved.
+                                <span data-i18n="ui.credits.developed_by">Finbred is developed by Jacob Bates.</span> <br/>
+                                <span data-i18n="ui.credits.copyright">Copyright (c) 2026. All Rights Reserved.</span>
                             </p>
 
-                            <div class="fw-bold">Music</div>
+                            <div class="fw-bold" data-i18n="ui.credits.heading_music">Music</div>
                             <ul class="small font-monospace ps-3 mb-3">
                                 <li>
                                     <strong>"C-Funk"</strong>, <strong>"Disco con Tutti"</strong>, <strong>"Disco Medusae"</strong>, <strong>"Disco Sting"</strong>, <strong>"Electro Cabello"</strong>, <strong>"Enter the Party"</strong>, <strong>"Ether Disco"</strong>, <strong>"Funky Chunk"</strong>, <strong>"Stringed Disco"</strong>, <strong>"Your Call"</strong> by
@@ -582,7 +586,7 @@
                                 </li>
                             </ul>
 
-                            <div class="fw-bold">Fonts</div>
+                            <div class="fw-bold" data-i18n="ui.credits.heading_fonts">Fonts</div>
                             <ul class="small font-monospace ps-3 mb-3">
                                 <li>
                                     <strong>Space Grotesk</strong> designed by
@@ -596,11 +600,11 @@
                                 </li>
                             </ul>
 
-                            <div class="fw-bold">Icons</div>
+                            <div class="fw-bold" data-i18n="ui.credits.heading_icons">Icons</div>
                             <p class="small font-monospace mb-2">
-                                Icons in Finbred are sourced from
+                                <span data-i18n="ui.credits.icons_prefix">Icons in Finbred are sourced from</span>
                                 <a href="https://iconify.design/" target="_blank" rel="noopener noreferrer" class="fw-semibold">Iconify</a>
-                                collections. They include assets from the following collections and creators:
+                                <span data-i18n="ui.credits.icons_suffix">collections. They include assets from the following collections and creators:</span>
                             </p>
                             <ul class="small font-monospace ps-3 mb-3">
                                 <li><strong>Codicons</strong> by Microsoft Corporation (CC BY 4.0 License)</li>
@@ -619,7 +623,7 @@
                         </div>
                     </div>
                     <div class="modal-footer bg-paper d-flex justify-content-end border-top-ink">
-                        <button type="button" class="btn btn-retro-secondary" data-action="closeCredits">Close</button>
+                        <button type="button" class="btn btn-retro-secondary" data-action="closeCredits" data-i18n="ui.common.close">Close</button>
                     </div>
                 </div>
             </div>
@@ -653,19 +657,19 @@
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link active text-white uppercase-tracking small fw-bold" id="tank-tab" data-bs-toggle="tab" data-bs-target="#tab-tank" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-tank"></div>
-                                    <span class="tab-label">Tank</span>
+                                    <span class="tab-label" data-i18n="ui.inventory.tab_tank">Tank</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" id="activity-tab" data-bs-toggle="tab" data-bs-target="#tab-activity" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-logs"></div>
-                                    <span class="tab-label">Logs</span>
+                                    <span class="tab-label" data-i18n="ui.inventory.tab_logs">Logs</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" id="chart-tab" data-bs-toggle="tab" data-bs-target="#tab-chart" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-chart"></div>
-                                    <span class="tab-label">Chart</span>
+                                    <span class="tab-label" data-i18n="ui.inventory.tab_chart">Chart</span>
                                 </button>
                             </li>
                         </ul>
@@ -676,9 +680,8 @@
                             <div class="tab-pane fade show active p-3" id="tab-tank">
                                 <div class="bg-graph border-celadon shadow-hard p-3 pb-1 px-3 m-1 mb-4">
                                     <div class="d-flex justify-content-between align-items-center mb-2">
-                                        <h6 class="modal-title font-monospace m-0">
-                                            Day
-                                            <span id="inventory-day" class="fw-bold text-sage-light">0</span>
+                                        <h6 class="modal-title font-monospace m-0" id="inventory-day">
+                                            Day <span class="fw-bold text-sage-light">0</span>
                                         </h6>
                                         <h6 class="modal-title font-monospace m-0">
                                             <span id="inventory-difficulty">Tank Janitor</span>
@@ -686,7 +689,7 @@
                                     </div>
                                     <div class="d-flex justify-content-between">
                                         <h6 class="modal-title font-monospace m-0 mb-2">
-                                            Bucket Size:
+                                            <span data-i18n="ui.inventory.bucket_size">Bucket Size:</span>
                                             <span id="inventory-deck-count" class="fw-bold text-sage-light">0</span>
                                         </h6>
                                     </div>
@@ -696,20 +699,20 @@
                             <div class="tab-pane fade p-0" id="tab-activity">
                                 <div class="d-flex justify-content-between align-items-center p-2 mb-0">
                                     <h6 class="modal-title font-monospace fw-bold px-2">
-                                        Mode:
+                                        <span data-i18n="ui.setup.label_mode">Mode:</span>
                                         <span id="inventory-mode" class="text-info"></span>
                                         <br />
-                                        Seed:
+                                        <span data-i18n="ui.setup.label_seed">Seed:</span>
                                         <span id="inventory-seed" class="text-info">000000</span>
                                     </h6>
                                     <div class="d-flex gap-2">
                                         <button class="btn btn-retro-info btn-sm d-flex align-items-center gap-2" data-action="copyURL">
                                             <div id="btn-copy-url-icon" class="ui-svg-mini"></div>
-                                            COPY URL
+                                            <span data-i18n="ui.inventory.copy_url">COPY URL</span>
                                         </button>
                                         <button id="btn-copy-seed" class="btn btn-retro-info btn-sm d-flex align-items-center gap-2" data-action="copySeed">
                                             <div id="btn-copy-seed-icon" class="ui-svg-mini"></div>
-                                            COPY SEED
+                                            <span data-i18n="ui.inventory.copy_seed">COPY SEED</span>
                                         </button>
                                     </div>
                                 </div>
@@ -717,11 +720,11 @@
                                 <div class="p-2 border-top-ink bg-paper d-flex justify-content-end gap-2">
                                     <button class="btn btn-retro-accent btn-sm d-flex align-items-center gap-2" data-action="copyDebug">
                                         <div id="btn-copy-debug-icon" class="ui-svg-mini"></div>
-                                        COPY DEBUG
+                                        <span data-i18n="ui.inventory.copy_debug">COPY DEBUG</span>
                                     </button>
                                     <button class="btn btn-retro-secondary btn-sm d-flex align-items-center gap-2" data-action="copyLog">
                                         <div id="btn-copy-log-icon" class="ui-svg-mini"></div>
-                                        COPY LOG
+                                        <span data-i18n="ui.inventory.copy_log">COPY LOG</span>
                                     </button>
                                 </div>
                             </div>
@@ -738,7 +741,7 @@
             <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
                 <div class="modal-content card-retro">
                     <div class="modal-header bg-retro-dark text-white pt-3 pb-2 border-0">
-                        <h5 class="modal-title font-monospace fw-bold uppercase-tracking m-0" id="modal-selection-title">CHOOSE A FISH</h5>
+                        <h5 class="modal-title font-monospace fw-bold uppercase-tracking m-0" id="modal-selection-title" data-i18n="ui.modals.choose_fish">CHOOSE A FISH</h5>
                     </div>
                     <div class="modal-body bg-paper p-3">
                         <div id="fish-selection-grid" class="fish-grid"></div>
@@ -753,21 +756,21 @@
                     <div class="modal-header bg-retro-dark text-white">
                         <h5 class="modal-title uppercase-tracking d-flex align-items-center">
                             <div id="modal-summary-icon" class="me-2 ui-svg-inline"></div>
-                            Bioscan Summary
+                            <span data-i18n="ui.summary.title">Bioscan Summary</span>
                         </h5>
                     </div>
                     <div class="modal-body bg-paper">
                         <div id="summary-crash-alert"></div>
                         <div id="summary-alert"></div>
                         <div id="summary-sections">
-                            <div id="summary-eod-heading" class="summary-section-heading">EOD Earnings</div>
+                            <div id="summary-eod-heading" class="summary-section-heading" data-i18n="ui.summary.eod_earnings">EOD Earnings</div>
                             <div id="summary-list" class="d-flex flex-column gap-1"></div>
-                            <div class="summary-section-heading">Compliance Target</div>
+                            <div class="summary-section-heading" data-i18n="ui.summary.compliance_target">Compliance Target</div>
                             <div id="summary-compliance-list" class="d-flex flex-column gap-1 mb-3"></div>
                         </div>
                         <hr class="border-ink" />
                         <div class="d-flex justify-content-between uppercase-tracking fw-bold h5 text-ink">
-                            <span>Total Earned:</span>
+                            <span data-i18n="ui.summary.total_earned">Total Earned:</span>
                             <span>
                                 <span id="summary-eggs" class="text-egg me-3"></span>
                                 <span id="summary-science" class="text-science"></span>
@@ -787,23 +790,23 @@
                     <div class="modal-header uppercase-tracking bg-retro-dark text-white">
                         <h5 class="modal-title d-flex align-items-center">
                             <div id="modal-shop-icon" class="me-2 ui-svg-inline"></div>
-                            Hatchery
+                            <span data-i18n="ui.shop.title">Hatchery</span>
                         </h5>
                         <div class="ms-auto d-flex gap-3 align-items-center">
-                            <span id="shop-currency-eggs" class="shop-currency-item" data-tooltip="Stashed Eggs / Max Eggs"></span>
-                            <span id="shop-currency-science" class="shop-currency-item" data-tooltip="Stashed Science / Max Science"></span>
+                            <span id="shop-currency-eggs" class="shop-currency-item" data-tooltip="Stashed Eggs / Max Eggs" data-i18n-tooltip="ui.hud.eggs_tooltip"></span>
+                            <span id="shop-currency-science" class="shop-currency-item" data-tooltip="Stashed Science / Max Science" data-i18n-tooltip="ui.hud.science_tooltip"></span>
                         </div>
                     </div>
                     <div class="modal-body bg-paper p-0">
                         <div class="stats-bar bg-retro-light py-2 px-3 fw-bold small uppercase-tracking">
                             <div class="stats-grid">
                                 <div class="stats-left">
-                                    <span id="shop-stat-day" class="stat-item text-ink" data-tooltip-title="Days Remaining" data-tooltip="Collect Omega Fish before time runs out!"></span>
+                                    <span id="shop-stat-day" class="stat-item text-ink" data-tooltip-title="Days Remaining" data-i18n-tooltip-title="ui.hud.days_remaining_title" data-tooltip="Collect Omega Fish before time runs out!" data-i18n-tooltip="ui.hud.days_remaining_tooltip"></span>
                                     <button id="shop-stat-weather" class="stat-item text-ink p-0" style="background: none; border: none; box-shadow: none" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" data-bs-content="Clear Skies."></button>
                                 </div>
                                 <div class="stats-right">
-                                    <span id="shop-stat-omega" class="stat-item" data-tooltip-title="Omega Fish in Bucket" data-tooltip="Bioscan the required number of Omega Fish into the tank on the same day to achieve victory."></span>
-                                    <span id="shop-stat-capacity" class="stat-item text-ink" data-tooltip-title="Fish in Bucket / Tank Capacity" data-tooltip="Expand to increase the max number of fish your tank can hold."></span>
+                                    <span id="shop-stat-omega" class="stat-item" data-tooltip-title="Omega Fish in Bucket" data-i18n-tooltip-title="ui.shop.omega_in_bucket_title" data-tooltip="Bioscan the required number of Omega Fish into the tank on the same day to achieve victory." data-i18n-tooltip="ui.shop.omega_in_bucket_tooltip"></span>
+                                    <span id="shop-stat-capacity" class="stat-item text-ink" data-tooltip-title="Fish in Bucket / Tank Capacity" data-i18n-tooltip-title="ui.shop.bucket_capacity_title" data-tooltip="Expand to increase the max number of fish your tank can hold." data-i18n-tooltip="ui.hud.tank_capacity_tooltip"></span>
                                 </div>
                             </div>
                         </div>
@@ -811,25 +814,25 @@
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link active uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-market" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-market"></div>
-                                    <span class="tab-label">Market</span>
+                                    <span class="tab-label" data-i18n="ui.shop.tab_market">Market</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-incubator" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-incubator"></div>
-                                    <span class="tab-label">Incubator</span>
+                                    <span class="tab-label" data-i18n="ui.shop.tab_incubator">Incubator</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-flush" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-flush"></div>
-                                    <span class="tab-label">Flush</span>
+                                    <span class="tab-label" data-i18n="ui.shop.tab_flush">Flush</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-deck" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-deck"></div>
-                                    <span class="tab-label">Bucket</span>
+                                    <span class="tab-label" data-i18n="ui.shop.tab_bucket">Bucket</span>
                                 </button>
                             </li>
                         </ul>
@@ -839,8 +842,8 @@
                             </div>
                             <div class="tab-pane fade" id="tab-incubator">
                                 <div class="d-flex justify-content-between align-items-center mb-2">
-                                    <div class="fw-bold small uppercase-tracking text-ink">Select Parents to Breed</div>
-                                    <button id="btn-incubator-odds" class="text-accent d-none" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" title="Incubation Odds">
+                                    <div class="fw-bold small uppercase-tracking text-ink" data-i18n="ui.incubator.select_parents">Select Parents to Breed</div>
+                                    <button id="btn-incubator-odds" class="text-accent d-none" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true" title="Incubation Odds" data-i18n-title="ui.incubator.odds_title">
                                         <div class="ui-svg-inline" id="btn-incubator-odds-eye"></div>
                                     </button>
                                 </div>
@@ -851,10 +854,10 @@
                                                 <div class="card-icon">
                                                     <div class="parent-placeholder-icon ui-svg-large text-ui-muted"></div>
                                                 </div>
-                                                <div class="card-name fw-bold uppercase-tracking">Parent A</div>
+                                                <div class="card-name fw-bold uppercase-tracking" data-i18n="ui.incubator.parent_a">Parent A</div>
                                             </div>
                                             <div class="stats-row-box"></div>
-                                            <div class="text-muted card-desc-text small">Select a fish from Bucket</div>
+                                            <div class="text-muted card-desc-text small" data-i18n="ui.incubator.select_from_bucket">Select a fish from Bucket</div>
                                         </div>
                                     </div>
                                     <div id="incubator-parent-b" class="incubator-parent-box incubator-parent-empty">
@@ -863,18 +866,18 @@
                                                 <div class="card-icon">
                                                     <div class="parent-placeholder-icon ui-svg-large text-ui-muted"></div>
                                                 </div>
-                                                <div class="card-name fw-bold uppercase-tracking">Parent B</div>
+                                                <div class="card-name fw-bold uppercase-tracking" data-i18n="ui.incubator.parent_b">Parent B</div>
                                             </div>
                                             <div class="stats-row-box"></div>
-                                            <div class="text-muted card-desc-text small">Select a fish from Bucket</div>
+                                            <div class="text-muted card-desc-text small" data-i18n="ui.incubator.select_from_bucket">Select a fish from Bucket</div>
                                         </div>
                                     </div>
                                 </div>
-                                <div class="fw-bold small uppercase-tracking text-ink mt-3 mb-2">Your Bucket</div>
+                                <div class="fw-bold small uppercase-tracking text-ink mt-3 mb-2" data-i18n="ui.incubator.your_bucket">Your Bucket</div>
                                 <div id="incubator-deck-grid" class="incubator-deck-grid"></div>
                             </div>
                             <div class="tab-pane fade" id="tab-flush">
-                                <div class="fw-bold small uppercase-tracking text-ink mb-2">Select toilet's victim</div>
+                                <div class="fw-bold small uppercase-tracking text-ink mb-2" data-i18n="ui.flush.select_victim">Select toilet's victim</div>
                                 <div class="flush-selector d-flex gap-3 justify-content-center">
                                     <div id="flush-toilet-box" class="incubator-parent-box incubator-parent-empty">
                                         <div class="parent-placeholder">
@@ -885,15 +888,15 @@
                                                 <div class="card-name fw-bold uppercase-tracking">???</div>
                                             </div>
                                             <div class="stats-row-box"></div>
-                                            <div class="text-muted card-desc-text small">Select a fish from Bucket</div>
+                                            <div class="text-muted card-desc-text small" data-i18n="ui.incubator.select_from_bucket">Select a fish from Bucket</div>
                                         </div>
                                     </div>
                                 </div>
-                                <div class="fw-bold small uppercase-tracking text-ink mt-3 mb-2">Your Bucket</div>
+                                <div class="fw-bold small uppercase-tracking text-ink mt-3 mb-2" data-i18n="ui.incubator.your_bucket">Your Bucket</div>
                                 <div id="flush-deck-grid" class="incubator-deck-grid"></div>
                             </div>
                             <div class="tab-pane fade" id="tab-deck">
-                                <div class="fw-bold small uppercase-tracking text-ink mb-2">View Fish in your Bucket</div>
+                                <div class="fw-bold small uppercase-tracking text-ink mb-2" data-i18n="ui.deck.view_bucket_fish">View Fish in your Bucket</div>
                                 <div class="flush-selector d-flex gap-3 justify-content-center">
                                     <div id="deck-preview-box" class="incubator-parent-box incubator-parent-empty">
                                         <div class="parent-placeholder">
@@ -904,11 +907,11 @@
                                                 <div class="card-name fw-bold uppercase-tracking">???</div>
                                             </div>
                                             <div class="stats-row-box"></div>
-                                            <div class="text-muted card-desc-text small">Select a fish from Bucket</div>
+                                            <div class="text-muted card-desc-text small" data-i18n="ui.incubator.select_from_bucket">Select a fish from Bucket</div>
                                         </div>
                                     </div>
                                 </div>
-                                <div class="fw-bold small uppercase-tracking text-ink mt-3 mb-2">Your Bucket</div>
+                                <div class="fw-bold small uppercase-tracking text-ink mt-3 mb-2" data-i18n="ui.incubator.your_bucket">Your Bucket</div>
                                 <div id="deck-tab-grid" class="incubator-deck-grid"></div>
                             </div>
                         </div>
@@ -916,12 +919,12 @@
                     <div class="modal-footer bg-paper d-flex justify-content-between border-top-ink">
                         <button id="btn-next-day" class="btn btn-retro-secondary fw-bold px-4 d-flex align-items-center gap-2" data-action="nextDay">
                             <div id="btn-next-day-icon" class="ui-svg-inline"></div>
-                            Start Day
+                            <span data-i18n="ui.shop.start_day">Start Day</span>
                         </button>
                         <div class="d-flex align-items-center gap-2">
                             <div id="footer-market-btns">
                                 <button id="btn-buy-capacity" class="btn btn-retro-science d-flex align-items-center gap-1" data-action="buyCapacity">
-                                    EXPAND (
+                                    <span data-i18n="ui.shop.expand">EXPAND</span> (
                                     <span id="shop-capacity-cost">2</span>
                                     <div id="btn-capacity-icon" class="ui-svg-mini"></div>
                                     )
@@ -929,7 +932,7 @@
                             </div>
                             <div id="footer-incubator-btns" style="display: none">
                                 <button id="btn-incubate" class="btn btn-retro-primary fw-bold d-flex align-items-center gap-1" disabled>
-                                    INCUBATE (
+                                    <span data-i18n="ui.incubator.incubate">INCUBATE</span> (
                                     <span id="incubate-cost-label"></span>
                                     <div id="incubate-cost-icon" class="ui-svg-mini"></div>
                                     )
@@ -937,7 +940,7 @@
                             </div>
                             <div id="footer-flush-btns" style="display: none">
                                 <button id="btn-flush" class="btn btn-retro-danger fw-bold d-flex align-items-center gap-1" disabled>
-                                    FLUSH (
+                                    <span data-i18n="ui.flush.flush">FLUSH</span> (
                                     <span id="flush-cost-label"></span>
                                     <div id="flush-cost-icon" class="ui-svg-mini"></div>
                                     )
@@ -946,7 +949,7 @@
                             <div id="footer-deck-btns" style="display: none">
                                 <button id="btn-pat-fish" class="btn btn-retro-accent fw-bold d-flex align-items-center gap-1" disabled>
                                     <div id="btn-pat-icon" class="ui-svg-inline"></div>
-                                    PAT FISH
+                                    <span data-i18n="ui.deck.pat_fish">PAT FISH</span>
                                 </button>
                             </div>
                         </div>
@@ -963,35 +966,35 @@
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link active text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-stats" type="button" role="tab" aria-selected="true">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-file"></div>
-                                    <span class="tab-label">File</span>
+                                    <span class="tab-label" data-i18n="ui.profile.tab_file">File</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-dex" type="button" role="tab">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-dex"></div>
-                                    <span class="tab-label">Dex</span>
+                                    <span class="tab-label" data-i18n="ui.profile.tab_dex">Dex</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-records" type="button" role="tab">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-records"></div>
-                                    <span class="tab-label">KPIs</span>
+                                    <span class="tab-label" data-i18n="ui.profile.tab_kpis">KPIs</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-pins" type="button" role="tab">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-pins"></div>
-                                    <span class="tab-label">Pins</span>
+                                    <span class="tab-label" data-i18n="ui.profile.tab_pins">Pins</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-themes" type="button" role="tab">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-themes"></div>
-                                    <span class="tab-label">Themes</span>
+                                    <span class="tab-label" data-i18n="ui.profile.tab_themes">Themes</span>
                                 </button>
                             </li>
                         </ul>
-                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" data-i18n-aria-label="ui.common.close"></button>
                     </div>
                     <div class="modal-body bg-paper p-0">
                         <div class="tab-content">
@@ -999,27 +1002,27 @@
                                 <div id="player-stats-container"></div>
                             </div>
                             <div class="tab-pane fade p-3" id="tab-profile-dex" role="tabpanel">
-                                <div class="settings-heading">DEXENDIUM</div>
+                                <div class="settings-heading" data-i18n="ui.dex.heading">DEXENDIUM</div>
                                 <div id="dex-container"></div>
                             </div>
                             <div class="tab-pane fade p-3" id="tab-profile-themes" role="tabpanel">
-                                <div class="settings-heading">Themes</div>
-                                <p class="text-muted fw-bold font-monospace mb-2">This is a feature preview concept in active development.</p>
+                                <div class="settings-heading" data-i18n="ui.themes.heading">Themes</div>
+                                <p class="text-muted fw-bold font-monospace mb-2" data-i18n="ui.themes.preview_lead">This is a feature preview concept in active development.</p>
                                 <p class="text-muted small font-monospace mb-2">
-                                    Selected themes are currently limited to rendered Card previews.
+                                    <span data-i18n="ui.themes.preview_desc_1">Selected themes are currently limited to rendered Card previews.</span>
                                     <br />
-                                    Available options and visual effects are subject to change.
+                                    <span data-i18n="ui.themes.preview_desc_2">Available options and visual effects are subject to change.</span>
                                 </p>
                                 <div id="themes-container"></div>
                             </div>
                             <div class="tab-pane fade p-3" id="tab-profile-pins" role="tabpanel">
-                                <div class="settings-heading">Pins of Fins</div>
-                                <p class="text-muted small font-monospace mb-2">Pin your favourite Finbreds from the Incubator to display them here.</p>
+                                <div class="settings-heading" data-i18n="ui.pins.heading">Pins of Fins</div>
+                                <p class="text-muted small font-monospace mb-2" data-i18n="ui.pins.subtitle">Pin your favourite Finbreds from the Incubator to display them here.</p>
                                 <div id="pins-container"></div>
                             </div>
                             <div class="tab-pane fade p-3" id="tab-profile-records" role="tabpanel">
-                                <div class="settings-heading">Lab KPI Report</div>
-                                <p class="text-muted small font-monospace mb-2">Your tracked career milestones and achievements.</p>
+                                <div class="settings-heading" data-i18n="ui.achievements.heading">Lab KPI Report</div>
+                                <p class="text-muted small font-monospace mb-2" data-i18n="ui.achievements.subtitle">Your tracked career milestones and achievements.</p>
                                 <div id="records-container"></div>
                             </div>
                         </div>
@@ -1034,11 +1037,11 @@
                     <div class="mb-3 d-flex justify-content-center">
                         <div id="modal-confirm-icon" class="ui-svg-large text-danger"></div>
                     </div>
-                    <h4 class="fw-bold mb-3 uppercase-tracking text-ink">Erase Data?</h4>
-                    <p class="mb-4 text-ink">This will erase ALL saved data: stats, DEXENDIUM discoveries, pinned Finbreds, settings, and tutorial progress. Consider exporting your profile first.</p>
+                    <h4 class="fw-bold mb-3 uppercase-tracking text-ink" data-i18n="ui.settings.erase_title">Erase Data?</h4>
+                    <p class="mb-4 text-ink" data-i18n="ui.settings.erase_body">This will erase ALL saved data: stats, DEXENDIUM discoveries, pinned Finbreds, settings, and tutorial progress. Consider exporting your profile first.</p>
                     <div class="d-flex gap-2">
-                        <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="cancelClearStorage">No, Cancel</button>
-                        <button class="btn btn-retro-danger flex-grow-1 fw-bold" data-action="executeClearStorage">Yes, Wipe It</button>
+                        <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="cancelClearStorage" data-i18n="ui.common.no_cancel">No, Cancel</button>
+                        <button class="btn btn-retro-danger flex-grow-1 fw-bold" data-action="executeClearStorage" data-i18n="ui.settings.erase_confirm">Yes, Wipe It</button>
                     </div>
                 </div>
             </div>
@@ -1050,12 +1053,12 @@
                     <div class="mb-3 d-flex justify-content-center">
                         <div id="modal-import-icon" class="ui-svg-large text-ui-accent"></div>
                     </div>
-                    <h4 class="fw-bold mb-3 uppercase-tracking text-ink">Restore Profile?</h4>
-                    <p class="mb-2 text-ink">This will replace your current profile with the imported data.</p>
+                    <h4 class="fw-bold mb-3 uppercase-tracking text-ink" data-i18n="ui.settings.restore_title">Restore Profile?</h4>
+                    <p class="mb-2 text-ink" data-i18n="ui.settings.restore_body">This will replace your current profile with the imported data.</p>
                     <div id="import-preview" class="text-start bg-retro-dark rounded p-3 mb-4 font-monospace small text-white"></div>
                     <div class="d-flex gap-2">
-                        <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="cancelImport">Cancel</button>
-                        <button class="btn btn-retro-danger flex-grow-1 fw-bold" data-action="executeImport">Restore</button>
+                        <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="cancelImport" data-i18n="ui.common.cancel">Cancel</button>
+                        <button class="btn btn-retro-danger flex-grow-1 fw-bold" data-action="executeImport" data-i18n="ui.settings.restore_confirm">Restore</button>
                     </div>
                 </div>
             </div>
@@ -1065,13 +1068,13 @@
             <div class="modal-dialog modal-dialog-centered">
                 <div class="modal-content card-retro">
                     <div class="modal-header bg-retro-dark text-white">
-                        <h5 class="fw-bold uppercase-tracking mb-0">Select Profile Icon</h5>
+                        <h5 class="fw-bold uppercase-tracking mb-0" data-i18n="ui.modals.select_profile_icon">Select Profile Icon</h5>
                     </div>
                     <div class="modal-body text-center p-4">
                         <div id="avatar-select-grid" class="avatar-select-grid"></div>
                         <div class="d-flex gap-2 mt-3">
-                            <button class="btn btn-retro-accent flex-grow-1 fw-bold" data-action="cancelAvatarSelect">Cancel</button>
-                            <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="confirmAvatarSelect">Confirm</button>
+                            <button class="btn btn-retro-accent flex-grow-1 fw-bold" data-action="cancelAvatarSelect" data-i18n="ui.common.cancel">Cancel</button>
+                            <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="confirmAvatarSelect" data-i18n="ui.common.confirm">Confirm</button>
                         </div>
                     </div>
                 </div>
@@ -1084,14 +1087,14 @@
                     <div class="mb-3 d-flex justify-content-center">
                         <div id="modal-skip-tutorial-icon" class="ui-svg-large text-danger"></div>
                     </div>
-                    <h4 class="fw-bold mb-3 uppercase-tracking text-ink">Bypass Induction?</h4>
+                    <h4 class="fw-bold mb-3 uppercase-tracking text-ink" data-i18n="ui.setup.skip_tutorial_title">Bypass Induction?</h4>
                     <p class="mb-2 text-ink">
-                        Onboarding is highly recommended. 
-                        <br /> Management are buried in paperwork though... so we could turn a blind fisheye.
-                        <br /> You'll still see Tutorial Tips unless you disable them.
+                        <span data-i18n="ui.setup.skip_tutorial_body_1">Onboarding is highly recommended.</span> 
+                        <br /> <span data-i18n="ui.setup.skip_tutorial_body_2">Management are buried in paperwork though... so we could turn a blind fisheye.</span>
+                        <br /> <span data-i18n="ui.setup.skip_tutorial_body_3">You'll still see Tutorial Tips unless you disable them.</span>
                     </p>
                     <hr />
-                    <p class="mb-4 text-ink">
+                    <p class="mb-4 text-ink" data-i18n-rich="ui.setup.skip_tutorial_replay">
                         Replay
                         <span class="fw-bold text-egg">Swimming-Lessons</span>
                         from the
@@ -1099,8 +1102,8 @@
                         tab for a follow-up induction any time.
                     </p>
                     <div class="d-flex gap-2">
-                        <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="cancelSkipTutorial">Nevermind...</button>
-                        <button class="btn btn-retro-accent flex-grow-1 fw-bold" data-action="executeSkipTutorial">I'm Qualified!</button>
+                        <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="cancelSkipTutorial" data-i18n="ui.setup.skip_tutorial_cancel">Nevermind...</button>
+                        <button class="btn btn-retro-accent flex-grow-1 fw-bold" data-action="executeSkipTutorial" data-i18n="ui.setup.skip_tutorial_confirm">I'm Qualified!</button>
                     </div>
                 </div>
             </div>
@@ -1124,13 +1127,13 @@
                 <div class="modal-content card-retro">
                     <div class="modal-header bg-retro-dark text-white pt-3 pb-2 border-0 position-relative">
                         <h5 class="modal-title font-monospace fw-bold uppercase-tracking m-0" id="fish-confirm-title"></h5>
-                        <button type="button" class="btn btn-sm p-1 d-none" id="btn-pin-toggle" title="Pin to DEXENDIUM">
+                        <button type="button" class="btn btn-sm p-1 d-none" id="btn-pin-toggle" title="Pin to DEXENDIUM" data-i18n-title="ui.modals.pin_to_dex_title">
                             <div class="ui-svg-inline text-white" id="btn-pin-icon"></div>
                         </button>
                     </div>
                     <div class="pin-drawer" id="pin-slot-drawer">
                         <div class="pin-drawer-inner p-2 text-center">
-                            <div class="small fw-bold uppercase-tracking mb-2 text-ink">Select Save Slot</div>
+                            <div class="small fw-bold uppercase-tracking mb-2 text-ink" data-i18n="ui.modals.select_save_slot">Select Save Slot</div>
                             <div class="pin-drawer-grid" id="pin-slot-grid"></div>
                         </div>
                     </div>
@@ -1260,7 +1263,7 @@
         <script src="vendors/chart.umd.min.js"></script>
         <script src="vendors/howler.min.js"></script>
         <script src="vendors/ZzFXMicro.min.js"></script>
-        <script src="finbred.min.js?v=1795785473410"></script>
+        <script src="finbred.min.js?v=1795858396793"></script>
         <script>
             if ("serviceWorker" in navigator) {
                 window.addEventListener("load", () => {
