@@ -65,11 +65,11 @@
             }
         </script>
 
-        <link rel="preload" href="finbred.min.js?v=1796020389845" as="script" />
+        <link rel="preload" href="finbred.min.js?v=1796109094382" as="script" />
 
         <link rel="stylesheet" href="vendors/bootstrap.min.css" />
 
-        <link rel="stylesheet" href="finbred.min.css?v=1796020389845" />
+        <link rel="stylesheet" href="finbred.min.css?v=1796109094382" />
     </head>
 
     <body class="bg-ink">
@@ -126,7 +126,7 @@
                 <div class="setup-card-shell w-100">
                     <ul class="nav nav-tabs w-100" id="setupTabs" role="tablist">
                         <li class="nav-item" role="presentation">
-                            <button class="nav-link active uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-setup-modes" type="button">
+                            <button class="nav-link active uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-setup-modes" type="button" id="tab-btn-modes">
                                 <div class="ui-svg-nav tab-icon" id="tab-icon-setup-modes"></div>
                                 <span class="tab-label" data-i18n="ui.setup.tab_modes">Modes</span>
                             </button>
@@ -324,6 +324,11 @@
                     <div id="target-overlay" class="d-none">
                         <div class="target-msg mb-3 shadow-hard" data-i18n="ui.hud.select_a_fish">SELECT A FISH</div>
                     </div>
+                    <div id="tank-focus-reticle" class="tank-focus-reticle d-none" aria-hidden="true">
+                        <div class="tank-focus-box">
+                            <span class="tank-focus-badge"></span>
+                        </div>
+                    </div>
                     <div id="bioscan-overlay" class="d-none">
                         <div class="bioscan-line bioscan-line-a"></div>
                         <div class="bioscan-line bioscan-line-b"></div>
@@ -402,7 +407,7 @@
         </template>
 
         <div class="modal" id="modal-settings" tabindex="-1">
-            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
                 <div class="modal-content card-retro">
                     <div class="modal-header bg-retro-dark text-white pt-2 pb-0">
                         <ul class="nav nav-tabs border-0 w-100" id="settingsTabs" role="tablist">
@@ -416,6 +421,12 @@
                                 <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-gameplay" type="button">
                                     <div class="ui-svg-nav tab-icon" id="tab-icon-gameplay"></div>
                                     <span class="tab-label" data-i18n="ui.settings.tab_game">Game</span>
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-controls" type="button">
+                                    <div class="ui-svg-nav tab-icon" id="tab-icon-controls"></div>
+                                    <span class="tab-label" data-i18n="ui.settings.tab_controls">Controls</span>
                                 </button>
                             </li>
                             <li class="nav-item" role="presentation">
@@ -501,6 +512,9 @@
                                 </div>
                                 <div class="text-muted small font-monospace mb-3" data-i18n="ui.settings.toasts_desc">Suppresses pop-up toast notifications during gameplay.</div>
                             </div>
+                            <div class="tab-pane fade p-3" id="tab-settings-controls">
+                                <div id="controls-settings-container"></div>
+                            </div>
                             <div class="tab-pane fade p-3" id="tab-settings-info">
                                 <div class="settings-heading mt-3" data-i18n="ui.settings.heading_disclaimer">Content Disclaimer</div>
                                 <p class="text-ink text-muted font-monospace small" data-i18n="ui.settings.disclaimer_body">Finbred is in active development. Alpha and playtest builds may contain placeholder content and assets for prototyping.</p>
@@ -552,7 +566,7 @@
                             <div id="btn-restart-icon" class="ui-svg-inline"></div>
                             <span data-i18n="ui.settings.new_run">New Run</span>
                         </button>
-                        <button type="button" class="btn btn-retro-secondary" data-bs-dismiss="modal" data-i18n="ui.common.close">Close</button>
+                        <button type="button" class="btn btn-retro-secondary ms-auto" data-bs-dismiss="modal" data-i18n="ui.common.close">Close</button>
                     </div>
                 </div>
             </div>
@@ -1074,7 +1088,7 @@
                         <div id="avatar-select-grid" class="avatar-select-grid"></div>
                         <div class="d-flex gap-2 mt-3">
                             <button class="btn btn-retro-accent flex-grow-1 fw-bold" data-action="cancelAvatarSelect" data-i18n="ui.common.cancel">Cancel</button>
-                            <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="confirmAvatarSelect" data-i18n="ui.common.confirm">Confirm</button>
+                            <button id="btn-confirm-avatar" class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="confirmAvatarSelect" data-i18n="ui.common.confirm">Confirm</button>
                         </div>
                     </div>
                 </div>
@@ -1263,7 +1277,7 @@
         <script src="vendors/chart.umd.min.js"></script>
         <script src="vendors/howler.min.js"></script>
         <script src="vendors/ZzFXMicro.min.js"></script>
-        <script src="finbred.min.js?v=1796020389845"></script>
+        <script src="finbred.min.js?v=1796109094382"></script>
         <script>
             if ("serviceWorker" in navigator) {
                 window.addEventListener("load", () => {
