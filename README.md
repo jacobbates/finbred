@@ -359,23 +359,25 @@ Your player stats, biological discoveries, and challenge history are automatical
 ### Fonts
 
 - **Space Grotesk** designed by [Florian Karsten](https://floriankarsten.com/) ([SIL Open Font License 1.1](https://openfontlicense.org/))
+- **Space Mono** designed by [Colophon Foundry](https://www.colophon-foundry.org/) ([SIL Open Font License 1.1](https://openfontlicense.org/))
 - **Special Elite** designed by [Astigmatic](https://fonts.google.com/specimen/Special+Elite) ([Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0))
 
 ### Icons
 
 Icons in Finbred are sourced from [Iconify](https://iconify.design/) collections. They include assets from the following collections and creators:
 
-- **Codicons** by Microsoft Corporation (CC BY 4.0 License)
-- **EmojiOne Monotone** by JoyPixels (Attribution Required)
-- **Font Awesome 6 Solid** by Fonticons, Inc. (CC BY 4.0 License)
-- **Game-Icons** by Game-icons.net contributors (CC BY 3.0 License)
-- **Hugeicons** by Hugeicons (Attribution Required)
-- **Lucide** by Lucide Contributors (ISC License)
-- **Material Design Icons** by Pictogrammers (Apache 2.0 License)
-- **Material Line Icons** by Vivid Seats (MIT License)
-- **Material Symbols** by Google (Apache 2.0 License)
-- **Streamline** by Streamline (CC BY 4.0 License)
-- **Tabler Icons** by Paweł Kuna (MIT License)
+- **Codicons** by Microsoft Corporation ([CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/))
+- **Emoji One (Monotone)** by Emoji One ([CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/))
+- **Fluent UI System Icons** by Microsoft Corporation ([MIT License](https://opensource.org/license/mit))
+- **Font Awesome 6 Solid** by Fonticons, Inc. ([CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/))
+- **Game-Icons** by Game-icons.net contributors ([CC BY 3.0 License](https://creativecommons.org/licenses/by/3.0/))
+- **Huge Icons** by Hugeicons ([MIT License](https://opensource.org/license/mit))
+- **Lucide** by Lucide Contributors ([ISC License](https://opensource.org/license/isc-license-txt))
+- **Material Design Icons** by Pictogrammers ([Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0))
+- **Material Line Icons** by Vjacheslav Trushkin ([MIT License](https://opensource.org/license/mit))
+- **Material Symbols** by Google ([Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0))
+- **Streamline Freehand** by Streamline ([CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/))
+- **Tabler Icons** by Paweł Kuna ([MIT License](https://opensource.org/license/mit))
 
 ---
 
