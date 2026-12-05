@@ -145,12 +145,12 @@ If Day 30 concludes without the required Omega Fish in your tank, your audit fai
 
 Daily yields are extracted during Bioscanning at the end of each day adding to your total reserves. Earnings carry over between days, but your stashed reserves have a strict **50 unit cap**.
 
-| Feature        | Details                                                                                           |
+| Feature | Details |
 | :------------- | :------------------------------------------------------------------------------------------------ |
-| 🥚 **Eggs**    | Extracted from daily yields. Spent in the Hatchery to draft market fish or incubate Finbreds.     |
+| 🥚 **Eggs** | Extracted from daily yields. Spent in the Hatchery to draft market fish or incubate Finbreds. |
 | 🧪 **Science** | Extracted from daily yields. Spent in the Hatchery to expand tank capacity or flush the unwanted. |
-| **Capacity**   | Tanks start at 5 slots and max out at 40. Expansion costs scale upward with every purchase.       |
-| **Corpses**    | Predator-consumed specimens leave behind floating corpses. Bones consume zero tank capacity.      |
+| **Capacity** | Tanks start at 5 slots and max out at 40. Expansion costs scale upward with every purchase. |
+| **Corpses** | Predator-consumed specimens leave behind floating corpses. Bones consume zero tank capacity. |
 
 ### Ammonia & Tank Crashes
 
@@ -170,26 +170,27 @@ Certain specimens excrete ammonia into the water, tracked by a rising ☣️ ind
 
 Select your starting bucket and Hatchery pool:
 
-| Game Mode       | Type       | Description                                                                                                                               |
-| :-------------- | :--------- | :---------------------------------------------------------------------------------------------------------------------------------------- |
-| **Daily-Dive**  | Seeded     | Today's globally broadcasted Finbred run. Put your janitorial tank skills to the test... daily!                                           |
-| **Rogue-Sea**   | Roguelike  | Complete Roguelike chaos. The Hatchery Market shuffles each day. Adapt or perish.                                                         |
-| **Draft-Pool**  | Draft      | A randomized pool of 10 fish. Executive orders have locked down the market. No rerolls.                                                   |
-| **Sand-Lab**    | Sandbox    | Discovered biological specimens are available in the Hatchery for experimentation. Stat-tracking disabled. Green is not a creative color. |
-| **Seeded-Swim** | Seeded     | Enter a custom seed number to initiate a specific run or retry a past experiment.                                                         |
-| **Exotic-Reef** | Challenges | Challenge scenarios with curated tide pools. Will you manage the tank or will it manage you?                                              |
+| Game Mode | Type | Description |
+| :-------------- | :---------- | :---------------------------------------------------------------------------------------------------------------------------------------- |
+| **Daily-Dive** | Seeded | Today's globally broadcasted Finbred run. Put your janitorial tank skills to the test... daily! |
+| **Rogue-Sea** | Roguelike | Complete Roguelike chaos. The Hatchery Market shuffles each day. Adapt or perish. |
+| **Draft-Pool** | Draft | A randomized pool of 10 fish. Executive orders have locked down the market. No rerolls. |
+| **Sand-Lab** | Sandbox | Discovered biological specimens are available in the Hatchery for experimentation. Stat-tracking disabled. Green is not a creative color. |
+| **Seeded-Swim** | Seeded | Enter a custom seed number to initiate a specific run or retry a past experiment. |
+| **Exotic-Reef** | Challenges | Challenge scenarios with curated tide pools. Will you manage the tank or will it manage you? |
+| **FVD-Video** | Replays | Audit compliance is serious business. Run replays can be analysed via in-game FVD Video playback technology. |
 
 #### Exotic-Reef Challenges
 
-| Challenge            | Description                                                                                                                                                                                                                                                                                                              |
+| Challenge | Description |
 | :------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Swimming-Lessons** | A sheltered reef for new Tank Janitors. Collect 1 Omega Fish in the tank before Day 15. Pool: Goldfin, Krub, Shrump, Gagfish, Extrovurtle, Gulpleco, Neotet, Bettamax, Bufferfish + Sundisc.                                                                                                                             |
-| **Moby-Deck**        | Seeking a colossal legend could threaten capacity. Can you balance the books before imminent failure? Call me Fishmael. Pool: Gruppy, Goldfin, Gagfish, Neotet, Bettamax, Extrovurtle, Krub, Labster, Shrump + Spam Whale.                                                                                               |
-| **Fish-Bones**       | A lethal ecosystem focused on asset liquidation and localized necromancy. Dead fish can be resources. That's just recycling, really. Starting Bucket: 3 Gruppy, 1 Moorless Idler, 1 Dullphin, 4 Krub, 1 Flatflesh. Pool: Krub, Snool, Piranaah, Menta Ray, Ghostfin, Krubfrog, Wormbie, Flatflesh, Octoplus, Great Byte. |
-| **Neon-Nights**      | A volatile tank poisoned by no-good-punk Bettamax fish, eating seeds as a pastime activity. Deploy Bufferfish to survive the toxicity of our city. Pool: Goldfin, Neotet, Bettamax, Bufferfish, Shrump, Starefish, Anglerphish, Flatflesh + Krakpot, Sundisc.                                                            |
-| **Funny-Fish**       | A legally distinct collection of lab assets. Pat them. Stare at them longingly. Pool: Goldfin, Krub, Gagfish, Blu-Tang, Moorless Idler, Extrovurtle, Starefish, Bufferfish, Shrump, Skimhorse, Menta Ray, Great Byte.                                                                                                    |
-| **Slamon-Run**       | The Slamon are migrating, and bringing uninvited guests against company policy. Starting Bucket: 10 Slamon. Pool: Slamon, Snool, Bufferfish, Gulpleco, Labster, Shrump, Piranaah, Great Byte.                                                                                                                            |
-| **Three-Will**       | When overweight Orculls attempt to jump suspiciously low marine walls... Starting Bucket: 4 Thumphead, 4 Goldfin, 2 Labster. Pool: Goldfin, Thumphead, Labster, Gulpleco, Skimhorse, Ghostfin, Zeal, Dullphin, Blu-Tang, Orcull.                                                                                         |
+| **Swimming-Lessons** | A sheltered reef for new Tank Janitors. Collect 1 Omega Fish in the tank before Day 15. Pool: Goldfin, Krub, Shrump, Gagfish, Extrovurtle, Gulpleco, Neotet, Bettamax, Bufferfish + Sundisc. |
+| **Moby-Deck** | Seeking a colossal legend could threaten capacity. Can you balance the books before imminent failure? Call me Fishmael. Pool: Gruppy, Goldfin, Gagfish, Neotet, Bettamax, Extrovurtle, Krub, Labster, Shrump + Spam Whale. |
+| **Fish-Bones** | A lethal ecosystem focused on asset liquidation and localized necromancy. Dead fish can be resources. That's just recycling, really. Starting Bucket: 3 Gruppy, 1 Moorless Idler, 1 Dullphin, 4 Krub, 1 Flatflesh. Pool: Krub, Snool, Piranaah, Menta Ray, Ghostfin, Krubfrog, Wormbie, Flatflesh, Octoplus, Great Byte. |
+| **Neon-Nights** | A volatile tank poisoned by no-good-punk Bettamax fish, eating seeds as a pastime activity. Deploy Bufferfish to survive the toxicity of our city. Pool: Goldfin, Neotet, Bettamax, Bufferfish, Shrump, Starefish, Anglerphish, Flatflesh + Krakpot, Sundisc. |
+| **Funny-Fish** | A legally distinct collection of lab assets. Pat them. Stare at them longingly. Pool: Goldfin, Krub, Gagfish, Blu-Tang, Moorless Idler, Extrovurtle, Starefish, Bufferfish, Shrump, Skimhorse, Menta Ray, Great Byte. |
+| **Slamon-Run** | The Slamon are migrating, and bringing uninvited guests against company policy. Starting Bucket: 10 Slamon. Pool: Slamon, Snool, Bufferfish, Gulpleco, Labster, Shrump, Piranaah, Great Byte. |
+| **Three-Will** | When overweight Orculls attempt to jump suspiciously low marine walls... Starting Bucket: 4 Thumphead, 4 Goldfin, 2 Labster. Pool: Goldfin, Thumphead, Labster, Gulpleco, Skimhorse, Ghostfin, Zeal, Dullphin, Blu-Tang, Orcull. |
 
 ### Seeded Runs
 
@@ -214,63 +215,63 @@ All fish, their cost, base daily yields, ammonia contribution, and special abili
 
 ### Common Fish
 
-|                                                  | Fish               | 💰   | 🥚  | 🧪  | ☣️  | Description                                           | Ability                                                                    |
+| | Fish | 💰 | 🥚 | 🧪 | ☣️ | Description | Ability |
 | ------------------------------------------------ | ------------------ | ---- | --- | --- | --- | ----------------------------------------------------- | -------------------------------------------------------------------------- |
-| <img src="sprites/f_guppy.svg" width="32">       | **Gruppy**         | Free | +1  | -   | +1  | Costs nothing. You get what you pay for.              | -                                                                          |
-| <img src="sprites/f_goldfish.svg" width="32">    | **Goldfin**        | 2    | +1  | -   | -   | A disposable and plentiful asset.                     | -                                                                          |
-| <img src="sprites/f_crab.svg" width="32">        | **Krub**           | 3    | -   | +1  | -   | A chill crab that loves Science.                      | -                                                                          |
-| <img src="sprites/f_neon.svg" width="32">        | **Neotet**         | 3    | −1  | +2  | -   | Less Eggs, more Science. Simple.                      | -                                                                          |
-| <img src="sprites/f_snail.svg" width="32">       | **Snool**          | 5    | +1  | -   | -   | Neat and tidy. Scrubs 1 Ammonia on arrival.           | [Cleaner](#traits-and-abilities)                                           |
-| <img src="sprites/f_clam.svg" width="32">        | **Clamdestine**    | 5    | +?  | -   | -   | Eggs for empty capacity. A lonely life.               | [Benthic](#traits-and-abilities)                                           |
-| <img src="sprites/f_clownfish.svg" width="32">   | **Gagfish**        | 5    | +?  | -1  | -   | Bonus Eggs if you pack the tank. Not funny.           | [Gregarious](#traits-and-abilities)                                        |
-| <img src="sprites/f_salmon.svg" width="32">      | **Slamon**         | 5    | +2  | -   | -   | Pulls Transient fish in from the ocean.               | [Migrator](#traits-and-abilities)                                          |
-| <img src="sprites/f_seaurchin.svg" width="32">   | **Sporchin**       | 5    | +3  | +2  | +1  | Poisons a fish on arrival. Good stats, bad vibes?     | [Poisonous](#traits-and-abilities)                                         |
-| <img src="sprites/f_shrimp.svg" width="32">      | **Shrump**         | 4    | -   | +?  | -   | Thrives in dirty water. Ammonia = profit?             | [Scavenger](#traits-and-abilities)                                         |
-| <img src="sprites/f_turtle.svg" width="32">      | **Extrovurtle**    | 5    | +?  | -   | -   | Eggs for every Mediocre Goldfin in the tank.          | [Socialite](#traits-and-abilities)                                         |
-| <img src="sprites/f_nutria.svg" width="32">      | **Neutorino**      | 5    | +1  | +2  | +1  | Cheeky rascal. Burrows back to Bucket on demand.      | [Burrower](#traits-and-abilities) ⚡                                       |
-| <img src="sprites/f_ammonite.svg" width="32">    | **Gammanite**      | 6    | +2  | -1  | -   | An omniscient gaze. Peek before you fish.             | [Foresighted](#traits-and-abilities) ⚡, [Inedible](#traits-and-abilities) |
-| <img src="sprites/f_angler.svg" width="32">      | **Anglerphish**    | 6    | +2  | -   | -   | Lures a non-toxic fish from your Bucket.              | [Lurer](#traits-and-abilities) ⚡                                          |
-| <img src="sprites/f_betta.svg" width="32">       | **Bettamax**       | 6    | -   | +4  | +1  | Luxe Science lover and hot mess. Betta be careful.    | -                                                                          |
-| <img src="sprites/f_seahorse.svg" width="32">    | **Skimhorse**      | 6    | +?  | +?  | -   | Bets on a mate. What could go wrong?                  | [Jockey](#traits-and-abilities)                                            |
-| <img src="sprites/f_starfish.svg" width="32">    | **Starefish**      | 6    | +?  | -   | -   | Stares, unblinking. Just waiting for a mate.          | [Rockpooler](#traits-and-abilities)                                        |
-| <img src="sprites/f_worm.svg" width="32">        | **Wormbie**        | 6    | +?  | +?  | -   | Devours the dead for an instant payout.               | [Bone Eater](#traits-and-abilities)                                        |
-| <img src="sprites/f_frog.svg" width="32">        | **Krubfrog**       | 6    | -   | -   | -   | Takes up no space. May eat a crustacean when fished.  | [Crustatiable](#traits-and-abilities), [Amphibian](#traits-and-abilities)  |
-| <img src="sprites/f_puffer.svg" width="32">      | **Bufferfish**     | 6    | +1  | -   | -   | Pokes unwanted fish from the tank for the day.        | [Poker](#traits-and-abilities) ⚡                                          |
-| <img src="sprites/f_bumphead.svg" width="32">    | **Thumphead**      | 5    | +2  | -   | +1  | A headcase meteorology can't comprehend.              | [Headboomer](#traits-and-abilities) ⚡                                     |
-| <img src="sprites/f_mbuna.svg" width="32">       | **Mbrawla**        | 6    | +3  | -1  | +1  | Territorial nemesis-seeker. Holds grudges (and Eggs). | [Rivalrous](#traits-and-abilities)                                         |
-| <img src="sprites/f_eel.svg" width="32">         | **Electric Pheel** | 6    | +1  | -   | -   | Converts Eggs to Science, electronically?             | [Battery](#traits-and-abilities) ⚡                                        |
-| <img src="sprites/f_flatfish.svg" width="32">    | **Flatflesh**      | 8    | -   | +5  | +1  | Devours a random fish on entry. Bottom's up.          | [Predator](#traits-and-abilities)                                          |
-| <img src="sprites/f_ghostfish.svg" width="32">   | **Ghostfin**       | 8    | +?  | -   | -   | Scores on the departed. More corpses, more Eggs.      | [Haunter](#traits-and-abilities)                                           |
-| <img src="sprites/f_jellyfish.svg" width="32">   | **Jellyfrisk**     | 8    | +1  | -1  | -   | Stings a fish to yield its score instantly.           | [Stinger](#traits-and-abilities) ⚡                                        |
-| <img src="sprites/f_pleco.svg" width="32">       | **Gulpleco**       | 7    | +1  | -   | -   | Guzzles all Ammonia when fished. A clean soul.        | [Suctionist](#traits-and-abilities)                                        |
-| <img src="sprites/f_seal.svg" width="32">        | **Zeal**           | 8    | +1  | -   | -   | Researches your Bucket. Fishes what you need.         | [Researcher](#traits-and-abilities) ⚡                                     |
-| <img src="sprites/f_bluetang.svg" width="32">    | **Blu-Tang**       | 9    | +1  | -   | -   | Makes a fish forget it's used an Action ability.      | [Amnestic](#traits-and-abilities) ⚡                                       |
-| <img src="sprites/f_lobster.svg" width="32">     | **Labster**        | 9    | -   | +3  | -   | Top-shelf Science hoarder. Red-faced.                 | -                                                                          |
-| <img src="sprites/f_moorishidol.svg" width="32"> | **Moorless Idler** | 9    | +1  | -   | -   | Evacuates the tank. Your emergency panic button.      | [Escapist](#traits-and-abilities) ⚡                                       |
-| <img src="sprites/f_crocodile.svg" width="32">   | **Cuckoodile**     | 10   | +2  | -   | +1  | Targets prey but thrashing causes collateral damage.  | [Deathroller](#traits-and-abilities) ⚡                                    |
-| <img src="sprites/f_octopus.svg" width="32">     | **Octoplus**       | 10   | -1  | -1  | -   | With great power comes a pretty big head.             | [Telekinetic](#traits-and-abilities) ⚡                                    |
-| <img src="sprites/f_piranha.svg" width="32">     | **Piranaah**       | 10   | -   | +2  | +1  | Permanently shreds non-toxic fish. Thins fins.        | [Shredder](#traits-and-abilities) ⚡                                       |
-| <img src="sprites/f_arowana.svg" width="32">     | **Errorwana**      | 10   | -   | +?  | -   | Airs dirty laundry. More Gruppies, more Science.      | [Matriarch](#traits-and-abilities)                                         |
-| <img src="sprites/s_tv.svg" width="32">          | **Cathode Ray**    | 10   | +2  | +2  | -   | Unknown sentience. Possibly also a fish?              | -                                                                          |
-| <img src="sprites/f_narwhal.svg" width="32">     | **Nullwhal**       | 12   | -   | -   | -   | Impales fish... but worth a lot dead.                 | [Impaler](#traits-and-abilities), [Ivoried](#traits-and-abilities)         |
-| <img src="sprites/f_mantaray.svg" width="32">    | **Menta Ray**      | 12   | -   | +?  | -   | Cleans the tank, scientifically.                      | [Filtrator](#traits-and-abilities)                                         |
-| <img src="sprites/f_dolphin.svg" width="32">     | **Dullphin**       | 12   | -1  | -1  | -   | Resurrects the dead with a mirthless smile.           | [Necromancer](#traits-and-abilities) ⚡                                    |
-| <img src="sprites/f_beluga.svg" width="32">      | **Awooga**         | 12   | -1  | -   | +1  | Affectionate. Adopts Transient Fish into your Bucket. | [Adopter](#traits-and-abilities) ⚡                                        |
+| <img src="sprites/f_guppy.svg" width="32"> | **Gruppy** | Free | +1 | - | +1 | Costs nothing. You get what you pay for. | - |
+| <img src="sprites/f_goldfish.svg" width="32"> | **Goldfin** | 2 | +1 | - | - | A disposable and plentiful asset. | - |
+| <img src="sprites/f_crab.svg" width="32"> | **Krub** | 3 | - | +1 | - | A chill crab that loves Science. | - |
+| <img src="sprites/f_neon.svg" width="32"> | **Neotet** | 3 | −1 | +2 | - | Less Eggs, more Science. Simple. | - |
+| <img src="sprites/f_snail.svg" width="32"> | **Snool** | 5 | +1 | - | - | Neat and tidy. Scrubs 1 Ammonia on arrival. | [Cleaner](#traits-and-abilities) |
+| <img src="sprites/f_clam.svg" width="32"> | **Clamdestine** | 5 | +? | - | - | Eggs for empty capacity. A lonely life. | [Benthic](#traits-and-abilities) |
+| <img src="sprites/f_clownfish.svg" width="32"> | **Gagfish** | 5 | +? | -1 | - | Bonus Eggs if you pack the tank. Not funny. | [Gregarious](#traits-and-abilities) |
+| <img src="sprites/f_salmon.svg" width="32"> | **Slamon** | 5 | +2 | - | - | Pulls Transient fish in from the ocean. | [Migrator](#traits-and-abilities) |
+| <img src="sprites/f_seaurchin.svg" width="32"> | **Sporchin** | 5 | +3 | +2 | +1 | Poisons a fish on arrival. Good stats, bad vibes? | [Poisonous](#traits-and-abilities) |
+| <img src="sprites/f_shrimp.svg" width="32"> | **Shrump** | 4 | - | +? | - | Thrives in dirty water. Ammonia = profit? | [Scavenger](#traits-and-abilities) |
+| <img src="sprites/f_turtle.svg" width="32"> | **Extrovurtle** | 5 | +? | - | - | Eggs for every Mediocre Goldfin in the tank. | [Socialite](#traits-and-abilities) |
+| <img src="sprites/f_nutria.svg" width="32"> | **Neutorino** | 5 | +1 | +2 | +1 | Cheeky rascal. Burrows back to Bucket on demand. | [Burrower](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_ammonite.svg" width="32"> | **Gammanite** | 6 | +2 | -1 | - | An omniscient gaze. Peek before you fish. | [Foresighted](#traits-and-abilities) ⚡, [Inedible](#traits-and-abilities) |
+| <img src="sprites/f_angler.svg" width="32"> | **Anglerphish** | 6 | +2 | - | - | Lures a non-toxic fish from your Bucket. | [Lurer](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_betta.svg" width="32"> | **Bettamax** | 6 | - | +4 | +1 | Luxe Science lover and hot mess. Betta be careful. | - |
+| <img src="sprites/f_seahorse.svg" width="32"> | **Skimhorse** | 6 | +? | +? | - | Bets on a mate. What could go wrong? | [Jockey](#traits-and-abilities) |
+| <img src="sprites/f_starfish.svg" width="32"> | **Starefish** | 6 | +? | - | - | Stares, unblinking. Just waiting for a mate. | [Rockpooler](#traits-and-abilities) |
+| <img src="sprites/f_worm.svg" width="32"> | **Wormbie** | 6 | +? | +? | - | Devours the dead for an instant payout. | [Bone Eater](#traits-and-abilities) |
+| <img src="sprites/f_frog.svg" width="32"> | **Krubfrog** | 6 | - | - | - | Takes up no space. May eat a crustacean when fished. | [Crustatiable](#traits-and-abilities), [Amphibian](#traits-and-abilities) |
+| <img src="sprites/f_puffer.svg" width="32"> | **Bufferfish** | 6 | +1 | - | - | Pokes unwanted fish from the tank for the day. | [Poker](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_bumphead.svg" width="32"> | **Thumphead** | 5 | +2 | - | +1 | A headcase meteorology can't comprehend. | [Headboomer](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_mbuna.svg" width="32"> | **Mbrawla** | 6 | +3 | -1 | +1 | Territorial nemesis-seeker. Holds grudges (and Eggs). | [Rivalrous](#traits-and-abilities) |
+| <img src="sprites/f_eel.svg" width="32"> | **Electric Pheel** | 6 | +1 | - | - | Converts Eggs to Science, electronically? | [Battery](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_flatfish.svg" width="32"> | **Flatflesh** | 8 | - | +5 | +1 | Devours a random fish on entry. Bottom's up. | [Predator](#traits-and-abilities) |
+| <img src="sprites/f_ghostfish.svg" width="32"> | **Ghostfin** | 8 | +? | - | - | Scores on the departed. More corpses, more Eggs. | [Haunter](#traits-and-abilities) |
+| <img src="sprites/f_jellyfish.svg" width="32"> | **Jellyfrisk** | 8 | +1 | -1 | - | Stings a fish to yield its score instantly. | [Stinger](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_pleco.svg" width="32"> | **Gulpleco** | 7 | +1 | - | - | Guzzles all Ammonia when fished. A clean soul. | [Suctionist](#traits-and-abilities) |
+| <img src="sprites/f_seal.svg" width="32"> | **Zeal** | 8 | +1 | - | - | Researches your Bucket. Fishes what you need. | [Researcher](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_bluetang.svg" width="32"> | **Blu-Tang** | 9 | +1 | - | - | Makes a fish forget it's used an Action ability. | [Amnestic](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_lobster.svg" width="32"> | **Labster** | 9 | - | +3 | - | Top-shelf Science hoarder. Red-faced. | - |
+| <img src="sprites/f_moorishidol.svg" width="32"> | **Moorless Idler** | 9 | +1 | - | - | Evacuates the tank. Your emergency panic button. | [Escapist](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_crocodile.svg" width="32"> | **Cuckoodile** | 10 | +2 | - | +1 | Targets prey but thrashing causes collateral damage. | [Deathroller](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_octopus.svg" width="32"> | **Octoplus** | 10 | -1 | -1 | - | With great power comes a pretty big head. | [Telekinetic](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_piranha.svg" width="32"> | **Piranaah** | 10 | - | +2 | +1 | Permanently shreds non-toxic fish. Thins fins. | [Shredder](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_arowana.svg" width="32"> | **Errorwana** | 10 | - | +? | - | Airs dirty laundry. More Gruppies, more Science. | [Matriarch](#traits-and-abilities) |
+| <img src="sprites/s_tv.svg" width="32"> | **Cathode Ray** | 10 | +2 | +2 | - | Unknown sentience. Possibly also a fish? | - |
+| <img src="sprites/f_narwhal.svg" width="32"> | **Nullwhal** | 12 | - | - | - | Impales fish... but worth a lot dead. | [Impaler](#traits-and-abilities), [Ivoried](#traits-and-abilities) |
+| <img src="sprites/f_mantaray.svg" width="32"> | **Menta Ray** | 12 | - | +? | - | Cleans the tank, scientifically. | [Filtrator](#traits-and-abilities) |
+| <img src="sprites/f_dolphin.svg" width="32"> | **Dullphin** | 12 | -1 | -1 | - | Resurrects the dead with a mirthless smile. | [Necromancer](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_beluga.svg" width="32"> | **Awooga** | 12 | -1 | - | +1 | Affectionate. Adopts Transient Fish into your Bucket. | [Adopter](#traits-and-abilities) ⚡ |
 
 ### Ω Omega Fish _(Win Condition)_
 
 Omega Fish are the rarest and most expensive entries. Secure your Threat Level's **Omega Fish target (x1–x4) in the tank simultaneously** to win. They have no deck limit.
 
-|                                                 | Fish           | 💰  | 🥚  | 🧪  | ☣️  | Description                                   | Ability                                                                 |
+| | Fish | 💰 | 🥚 | 🧪 | ☣️ | Description | Ability |
 | ----------------------------------------------- | -------------- | --- | --- | --- | --- | --------------------------------------------- | ----------------------------------------------------------------------- |
-| <img src="sprites/f_sunfish.svg" width="32">    | **Sundisc**    | 34  | -   | -   | +?  | May not choose kindness. Fickle like that.    | [Fickle](#traits-and-abilities)                                         |
-| <img src="sprites/f_kraken.svg" width="32">     | **Krakpot**    | 36  | -   | -3  | -   | Soulless Science sucker. A swimming Casino.   | [Gambler](#traits-and-abilities) ⚡                                     |
-| <img src="sprites/f_penguin.svg" width="32">    | **Pingwing**   | 34  | -   | -   | -   | Drags in Fish behind it against their will.   | [Synchronist](#traits-and-abilities)                                    |
-| <img src="sprites/f_axolotl.svg" width="32">    | **Haxolotl**   | 40  | -   | -   | -   | Takes up no space. Outsmarts death itself.    | [Autotomist](#traits-and-abilities), [Amphibian](#traits-and-abilities) |
-| <img src="sprites/f_greatwhite.svg" width="32"> | **Great Byte** | 36  | -2  | -   | +1  | Devours all prey. Inedible. Inevitable.       | [Predator](#traits-and-abilities), [Inedible](#traits-and-abilities)    |
-| <img src="sprites/f_spermwhale.svg" width="32"> | **Spam Whale** | 38  | -   | -   | -   | Too large for one slot. Insists size matters. | [Oversized](#traits-and-abilities)                                      |
-| <img src="sprites/f_orca.svg" width="32">       | **Orcull**     | 39  | +?  | -   | +1  | Shreds the weak and thrives amongst corpses.  | [Shredder](#traits-and-abilities) ⚡, [Haunter](#traits-and-abilities)  |
-| <img src="sprites/f_seadragon.svg" width="32">  | **Seadragoon** | 40  | +3  | -   | +2  | Scries any Transient Fish. Oceans fear it.    | [Oceanographer](#traits-and-abilities) ⚡                               |
+| <img src="sprites/f_sunfish.svg" width="32"> | **Sundisc** | 34 | - | - | +? | May not choose kindness. Fickle like that. | [Fickle](#traits-and-abilities) |
+| <img src="sprites/f_kraken.svg" width="32"> | **Krakpot** | 36 | - | -3 | - | Soulless Science sucker. A swimming Casino. | [Gambler](#traits-and-abilities) ⚡ |
+| <img src="sprites/f_penguin.svg" width="32"> | **Pingwing** | 34 | - | - | - | Drags in Fish behind it against their will. | [Synchronist](#traits-and-abilities) |
+| <img src="sprites/f_axolotl.svg" width="32"> | **Haxolotl** | 40 | - | - | - | Takes up no space. Outsmarts death itself. | [Autotomist](#traits-and-abilities), [Amphibian](#traits-and-abilities) |
+| <img src="sprites/f_greatwhite.svg" width="32"> | **Great Byte** | 36 | -2 | - | +1 | Devours all prey. Inedible. Inevitable. | [Predator](#traits-and-abilities), [Inedible](#traits-and-abilities) |
+| <img src="sprites/f_spermwhale.svg" width="32"> | **Spam Whale** | 38 | - | - | - | Too large for one slot. Insists size matters. | [Oversized](#traits-and-abilities) |
+| <img src="sprites/f_orca.svg" width="32"> | **Orcull** | 39 | +? | - | +1 | Shreds the weak and thrives amongst corpses. | [Shredder](#traits-and-abilities) ⚡, [Haunter](#traits-and-abilities) |
+| <img src="sprites/f_seadragon.svg" width="32"> | **Seadragoon** | 40 | +3 | - | +2 | Scries any Transient Fish. Oceans fear it. | [Oceanographer](#traits-and-abilities) ⚡ |
 
 ---
 
@@ -278,53 +279,53 @@ Omega Fish are the rarest and most expensive entries. Secure your Threat Level's
 
 ## Traits and Abilities
 
-| Name                 | Description                                                                                                                                                                              |
+| Name | Description |
 | :------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Adopter** ⚡       | Target a Transient Fish and adopt it from the Tank to your Bucket for tomorrow. That Fish is no longer Transient.                                                                        |
-| **Amnestic** ⚡      | Target a fish to restore its used Action ability. No effect if ability is still available or not an Action trait.                                                                        |
-| **Amphibian**        | Takes up no tank capacity. A freebie.                                                                                                                                                    |
-| **Autotomist**       | Survives being eaten. Sheds a corpse but regenerates.                                                                                                                                    |
-| **Barometer**        | Bonus +5 Eggs at end-of-day if weather is currently active.                                                                                                                              |
-| **Battery** ⚡       | Converts 5 Eggs into 5 Science on demand.                                                                                                                                                |
-| **Benthic**          | +1 Egg per unused tank capacity at end-of-day Bioscan. Rewards restraint.                                                                                                                |
-| **Bone Eater**       | Devours a corpse when fished, instantly earning +3 Eggs and +2 Science.                                                                                                                  |
-| **Burrower** ⚡      | Burrows out of the tank, returning into your Bucket to be redrawn. Bucket is reshuffled after use.                                                                                       |
-| **Cleaner**          | Scrubs 1 ammonia when fished into the tank.                                                                                                                                              |
-| **Crustatiable**     | 50% chance to devour a Crustacean (Krub, Shrump, Labster) when fished into the tank.                                                                                                     |
-| **Curer** ⚡         | Cures all poisoned fish in the tank, instantly earning +2 Science per fish cured.                                                                                                        |
-| **Deathroller** ⚡   | Target a fish to deathroll it into a corpse. Thrashing knocks another random fish from the tank as collateral damage. Both return to your Bucket tomorrow. Requires 3+ fish in the tank. |
-| **Escapist** ⚡      | Returns all fish to your Bucket and reshuffles, resetting the Tank. Exhausted abilities stay used.                                                                                       |
-| **Explodable** ⚡    | Detonates all fish currently in the tank including itself. Ammonia-producing fish leave corpses behind.                                                                                  |
-| **Fickle**           | Might produce ammonia when fished. Might not. Fickle like that.                                                                                                                          |
-| **Filtrator**        | Clears all ammonia when fished, earning +3 Science per ammonia cleared.                                                                                                                  |
-| **Foresighted** ⚡   | Peek at the next fish in your Bucket. Draw it or reshuffle.                                                                                                                              |
-| **Gambler** ⚡       | Literally bet all of your stashed Science on red or black. Double or nothing.                                                                                                            |
-| **Gregarious**       | Bonus +4 Eggs at end-of-day if the tank is full.                                                                                                                                         |
-| **Haunter**          | +2 Eggs per corpse in the tank at end-of-day. Death is profitable.                                                                                                                       |
-| **Headboomer** ⚡    | Aggressively ram a targeted Thumphead to cause a sonic boom, triggering a random weather change.                                                                                         |
-| **Impaler**          | Skewers a random tank occupant when fished. They return to your Bucket next day.                                                                                                         |
-| **Inedible**         | Cannot be eaten by other fish.                                                                                                                                                           |
-| **Ivoried**          | Instantly yields +10 Science when killed.                                                                                                                                                |
-| **Jockey**           | Bets on a random tank occupant when fished. Copies their end-of-day score.                                                                                                               |
-| **Lurer** ⚡         | Lures a random ammonia-free fish from your Bucket into the tank.                                                                                                                         |
-| **Matriarch**        | +2 Science per Mediocre Gruppy in the tank at end-of-day.                                                                                                                                |
-| **Migrator**         | Summons a random Transient Fish whenever it enters the tank. Transient Fish are temporary and do not return to your Bucket.                                                              |
-| **Necromancer** ⚡   | Resurrects all corpses as random transient fish. No corpses? The caster implodes. Transient fish do not return to your Bucket.                                                           |
-| **Oceanographer** ⚡ | Choose any common fish to instantly summon as transient (excludes undiscovered). Transient fish do not return to your Bucket.                                                            |
-| **Oversized**        | Takes up 2 tank slots. Worth the space?                                                                                                                                                  |
-| **Poisonous**        | Poisons a random tank occupant when fished. The victim expires after a few more draws.                                                                                                   |
-| **Poker** ⚡         | Target a fish to poke it out of the tank. It returns to your Bucket.                                                                                                                     |
-| **Predator**         | Devours a random tank occupant when fished. Victims return to your Bucket next day.                                                                                                      |
-| **Researcher** ⚡    | Search your Bucket and choose a common fish to draw.                                                                                                                                     |
-| **Rivalrous**        | Will attack a rival Mbrawla, or any fish with the Rivalrous trait, as it enters the tank.                                                                                                |
-| **Rockpooler**       | +1 Egg for each Finbred offspring in the tank that has the Rockpooler trait. Applied at end-of-day scoring.                                                                              |
-| **Scavenger**        | Earns +2 Science per ammonia at end-of-day. Loves a dirty tank.                                                                                                                          |
-| **Shredder** ⚡      | Target a non-toxic fish to permanently destroy it and remove it from your Bucket. Leaves a corpse behind.                                                                                |
-| **Socialite**        | +1 Egg per Mediocre Goldfin in the tank at end-of-day.                                                                                                                                   |
-| **Stinger** ⚡       | Target a fish to instantly yield its score. The target can still score at end-of-day.                                                                                                    |
-| **Suctionist**       | Clears all ammonia when fished into the tank.                                                                                                                                            |
-| **Synchronist**      | Pulls the next fish from your Bucket when fished into the tank.                                                                                                                          |
-| **Telekinetic** ⚡   | Target a fish to re-trigger its entry effect. Used on self or Omega Fish... minds are blown.                                                                                             |
+| **Adopter** ⚡ | Target a Transient Fish and adopt it from the Tank to your Bucket for tomorrow. That Fish is no longer Transient. |
+| **Amnestic** ⚡ | Target a fish to restore its used Action ability. No effect if ability is still available or not an Action trait. |
+| **Amphibian** | Takes up no tank capacity. A freebie. |
+| **Autotomist** | Survives being eaten. Sheds a corpse but regenerates. |
+| **Barometer** | Bonus +5 Eggs at end-of-day if weather is currently active. |
+| **Battery** ⚡ | Converts 5 Eggs into 5 Science on demand. |
+| **Benthic** | +1 Egg per unused tank capacity at end-of-day Bioscan. Rewards restraint. |
+| **Bone Eater** | Devours a corpse when fished, instantly earning +3 Eggs and +2 Science. |
+| **Burrower** ⚡ | Burrows out of the tank, returning into your Bucket to be redrawn. Bucket is reshuffled after use. |
+| **Cleaner** | Scrubs 1 ammonia when fished into the tank. |
+| **Crustatiable** | 50% chance to devour a Crustacean (Krub, Shrump, Labster) when fished into the tank. |
+| **Curer** ⚡ | Cures all poisoned fish in the tank, instantly earning +2 Science per fish cured. |
+| **Deathroller** ⚡ | Target a fish to deathroll it into a corpse. Thrashing knocks another random fish from the tank as collateral damage. Both return to your Bucket tomorrow. Requires 3+ fish in the tank. |
+| **Escapist** ⚡ | Returns all fish to your Bucket and reshuffles, resetting the Tank. Exhausted abilities stay used. |
+| **Explodable** ⚡ | Detonates all fish currently in the tank including itself. Ammonia-producing fish leave corpses behind. |
+| **Fickle** | Might produce ammonia when fished. Might not. Fickle like that. |
+| **Filtrator** | Clears all ammonia when fished, earning +3 Science per ammonia cleared. |
+| **Foresighted** ⚡ | Peek at the next fish in your Bucket. Draw it or reshuffle. |
+| **Gambler** ⚡ | Literally bet all of your stashed Science on red or black. Double or nothing. |
+| **Gregarious** | Bonus +4 Eggs at end-of-day if the tank is full. |
+| **Haunter** | +2 Eggs per corpse in the tank at end-of-day. Death is profitable. |
+| **Headboomer** ⚡ | Aggressively ram a targeted Thumphead to cause a sonic boom, triggering a random weather change. |
+| **Impaler** | Skewers a random tank occupant when fished. They return to your Bucket next day. |
+| **Inedible** | Cannot be eaten by other fish. |
+| **Ivoried** | Instantly yields +10 Science when killed. |
+| **Jockey** | Bets on a random tank occupant when fished. Copies their end-of-day score. |
+| **Lurer** ⚡ | Lures a random ammonia-free fish from your Bucket into the tank. |
+| **Matriarch** | +2 Science per Mediocre Gruppy in the tank at end-of-day. |
+| **Migrator** | Summons a random Transient Fish whenever it enters the tank. Transient Fish are temporary and do not return to your Bucket. |
+| **Necromancer** ⚡ | Resurrects all corpses as random transient fish. No corpses? The caster implodes. Transient fish do not return to your Bucket. |
+| **Oceanographer** ⚡ | Choose any common fish to instantly summon as transient (excludes undiscovered). Transient fish do not return to your Bucket. |
+| **Oversized** | Takes up 2 tank slots. Worth the space? |
+| **Poisonous** | Poisons a random tank occupant when fished. The victim expires after a few more draws. |
+| **Poker** ⚡ | Target a fish to poke it out of the tank. It returns to your Bucket. |
+| **Predator** | Devours a random tank occupant when fished. Victims return to your Bucket next day. |
+| **Researcher** ⚡ | Search your Bucket and choose a common fish to draw. |
+| **Rivalrous** | Will attack a rival Mbrawla, or any fish with the Rivalrous trait, as it enters the tank. |
+| **Rockpooler** | +1 Egg for each Finbred offspring in the tank that has the Rockpooler trait. Applied at end-of-day scoring. |
+| **Scavenger** | Earns +2 Science per ammonia at end-of-day. Loves a dirty tank. |
+| **Shredder** ⚡ | Target a non-toxic fish to permanently destroy it and remove it from your Bucket. Leaves a corpse behind. |
+| **Socialite** | +1 Egg per Mediocre Goldfin in the tank at end-of-day. |
+| **Stinger** ⚡ | Target a fish to instantly yield its score. The target can still score at end-of-day. |
+| **Suctionist** | Clears all ammonia when fished into the tank. |
+| **Synchronist** | Pulls the next fish from your Bucket when fished into the tank. |
+| **Telekinetic** ⚡ | Target a fish to re-trigger its entry effect. Used on self or Omega Fish... minds are blown. |
 
 ---
 

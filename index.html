@@ -65,11 +65,11 @@
             }
         </script>
 
-        <link rel="preload" href="finbred.min.js?v=1796402847606" as="script" />
+        <link rel="preload" href="finbred.min.js?v=1796469669957" as="script" />
 
         <link rel="stylesheet" href="vendors/bootstrap.min.css" />
 
-        <link rel="stylesheet" href="finbred.min.css?v=1796402847606" />
+        <link rel="stylesheet" href="finbred.min.css?v=1796469669957" />
     </head>
 
     <body class="bg-ink">
@@ -237,11 +237,11 @@
                                 <div class="d-flex gap-2 align-items-stretch">
                                     <button
                                         id="btn-watch-replay"
-                                        class="btn btn-retro-dive btn-lg fw-bold px-3 d-none justify-content-center align-items-center flex-shrink-0"
+                                        class="btn btn-retro-secondary btn-lg fw-bold px-2 py-0 d-none justify-content-center align-items-center flex-shrink-0"
                                         data-action="watchReplay"
-                                        data-tooltip="Watch Tank CCTV Replay"
+                                        data-tooltip="Watch FVD Replay"
                                         data-i18n-tooltip="ui.setup.watch_replay"
-                                        aria-label="Watch Tank CCTV Replay"
+                                        aria-label="Watch FVD Replay"
                                         data-i18n-aria-label="ui.setup.watch_replay"
                                     >
                                         <div id="btn-watch-replay-icon" class="ui-svg-control"></div>
@@ -251,7 +251,7 @@
                                         <span id="btn-start-label" data-i18n="ui.setup.start_run">START RUN</span>
                                     </button>
                                 </div>
-                                <button id="btn-skip-tutorial" class="btn btn-retro-danger fw-bold mt-3 d-none" data-action="confirmSkipTutorial" data-i18n="ui.setup.skip_induction">SKIP INDUCTION</button>
+                                <button id="btn-skip-tutorial" class="btn btn-retro-accent fw-bold mt-3 d-none" data-action="confirmSkipTutorial" data-i18n="ui.setup.skip_induction">SKIP INDUCTION</button>
                             </div>
                         </div>
                     </div>
@@ -365,14 +365,14 @@
                     </div>
                 </div>
 
-                <div id="replay-ticker" class="replay-ticker d-none bg-graph px-3 py-2" aria-live="polite">
+                <div id="replay-ticker" class="replay-ticker bg-retro-light d-none px-3 py-2" aria-live="polite">
                     <div class="ui-container d-flex align-items-center gap-2">
-                        <span id="replay-ticker-icon" class="ui-svg-inline text-theme-light flex-shrink-0"></span>
+                        <span id="replay-ticker-icon" class="ui-svg-inline  text-theme-dark flex-shrink-0"></span>
                         <span id="replay-ticker-text" class="replay-ticker-text font-monospace small fw-bold text-truncate"></span>
                     </div>
                 </div>
 
-                <div class="controls-area p-3 bg-paper border-top-ink" style="z-index: 25">
+                <div class="controls-area p-3 border-top-ink" style="z-index: 25">
                     <div class="ui-container d-flex gap-2">
                         <button id="btn-inventory" class="btn btn-retro-info shadow-hard d-flex justify-content-center align-items-center" data-action="openInventory">
                             <div id="btn-inventory-icon" class="ui-svg-nav"></div>
@@ -387,30 +387,32 @@
                         </button>
                         <div id="replay-controls" class="replay-controls d-none flex-grow-1" role="toolbar" aria-label="Replay playback controls" data-i18n-aria-label="ui.replay.toolbar_aria">
                             <div class="replay-row-primary">
-                                <button id="btn-replay-exit" class="btn btn-retro-danger fw-bold replay-btn replay-btn-exit" data-replay-action="exit" data-i18n="ui.replay.exit">EXIT</button>
-                                <button id="btn-replay-reset" class="btn btn-retro-info replay-btn" data-replay-action="reset" data-tooltip="Reset to Day 1 Step 0" data-i18n-tooltip="ui.replay.tip_reset" aria-label="Reset to Day 1 Step 0" data-i18n-aria-label="ui.replay.tip_reset">
+                                <button id="btn-replay-exit" class="btn btn-retro-danger replay-btn" data-replay-action="exit" data-tooltip="Exit Replay" data-i18n-tooltip="ui.replay.exit_replay" aria-label="Exit Replay" data-i18n-aria-label="ui.replay.exit_replay">
+                                    <div id="replay-exit-icon" class="ui-svg-control"></div>
+                                </button>
+                                <button id="btn-replay-reset" class="btn btn-retro-replay replay-btn" data-replay-action="reset" data-tooltip="Reset Replay" data-i18n-tooltip="ui.replay.tip_reset" aria-label="Reset Replay" data-i18n-aria-label="ui.replay.tip_reset">
                                     <div id="replay-reset-icon" class="ui-svg-control"></div>
                                 </button>
-                                <button id="btn-replay-speed" class="btn btn-retro-info fw-bold font-monospace replay-btn replay-btn-speed" data-replay-action="speed" data-tooltip="Cycle Playback Speed" data-i18n-tooltip="ui.replay.tip_speed" aria-label="Cycle Playback Speed" data-i18n-aria-label="ui.replay.tip_speed">1X</button>
+                                <button id="btn-replay-speed" class="btn btn-retro-replay fw-bold font-monospace replay-btn replay-btn-speed" data-replay-action="speed" data-tooltip="Cycle Playback Speed" data-i18n-tooltip="ui.replay.tip_speed" aria-label="Cycle Playback Speed" data-i18n-aria-label="ui.replay.tip_speed">1X</button>
                                 <button id="btn-replay-play" class="btn btn-retro-primary replay-btn" data-replay-action="togglePlay" data-tooltip="Play Replay" data-i18n-tooltip="ui.replay.tip_play" aria-label="Play Replay" data-i18n-aria-label="ui.replay.tip_play">
                                     <div id="replay-play-icon" class="ui-svg-control"></div>
                                 </button>
                             </div>
                             <div class="replay-row-scrub">
-                                <button id="btn-replay-prev-day" class="btn btn-retro-info replay-btn" data-replay-action="prevDay" data-tooltip="Previous Day" data-i18n-tooltip="ui.replay.tip_prev_day" aria-label="Previous Day" data-i18n-aria-label="ui.replay.tip_prev_day">
+                                <button id="btn-replay-prev-day" class="btn btn-retro-replay replay-btn" data-replay-action="prevDay" data-tooltip="Previous Day" data-i18n-tooltip="ui.replay.tip_prev_day" aria-label="Previous Day" data-i18n-aria-label="ui.replay.tip_prev_day">
                                     <div id="replay-prev-day-icon" class="ui-svg-control"></div>
                                 </button>
-                                <button id="btn-replay-prev-step" class="btn btn-retro-info replay-btn" data-replay-action="prevStep" data-tooltip="Previous Step" data-i18n-tooltip="ui.replay.tip_prev_step" aria-label="Previous Step" data-i18n-aria-label="ui.replay.tip_prev_step">
+                                <button id="btn-replay-prev-step" class="btn btn-retro-replay replay-btn" data-replay-action="prevStep" data-tooltip="Previous Step" data-i18n-tooltip="ui.replay.tip_prev_step" aria-label="Previous Step" data-i18n-aria-label="ui.replay.tip_prev_step">
                                     <div id="replay-prev-step-icon" class="ui-svg-control"></div>
                                 </button>
                                 <div class="replay-step-readout d-flex align-items-stretch gap-1" aria-label="Replay step progress" data-i18n-aria-label="ui.replay.step_progress_aria">
                                     <span id="replay-step-current" class="replay-step-box replay-step-box-current font-monospace fw-bold">0</span>
                                     <span id="replay-step-total" class="replay-step-box replay-step-box-total font-monospace fw-bold">0</span>
                                 </div>
-                                <button id="btn-replay-next-step" class="btn btn-retro-info replay-btn" data-replay-action="nextStep" data-tooltip="Next Step" data-i18n-tooltip="ui.replay.tip_next_step" aria-label="Next Step" data-i18n-aria-label="ui.replay.tip_next_step">
+                                <button id="btn-replay-next-step" class="btn btn-retro-replay replay-btn" data-replay-action="nextStep" data-tooltip="Next Step" data-i18n-tooltip="ui.replay.tip_next_step" aria-label="Next Step" data-i18n-aria-label="ui.replay.tip_next_step">
                                     <div id="replay-next-step-icon" class="ui-svg-control"></div>
                                 </button>
-                                <button id="btn-replay-next-day" class="btn btn-retro-info replay-btn" data-replay-action="nextDay" data-tooltip="Next Day" data-i18n-tooltip="ui.replay.tip_next_day" aria-label="Next Day" data-i18n-aria-label="ui.replay.tip_next_day">
+                                <button id="btn-replay-next-day" class="btn btn-retro-replay replay-btn" data-replay-action="nextDay" data-tooltip="Next Day" data-i18n-tooltip="ui.replay.tip_next_day" aria-label="Next Day" data-i18n-aria-label="ui.replay.tip_next_day">
                                     <div id="replay-next-day-icon" class="ui-svg-control"></div>
                                 </button>
                             </div>
@@ -477,38 +479,40 @@
             <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
                 <div class="modal-content card-retro">
                     <div class="modal-header bg-retro-dark text-white pt-2 pb-0">
-                        <ul class="nav nav-tabs border-0 w-100" id="settingsTabs" role="tablist">
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link active text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-av" type="button">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-av"></div>
-                                    <span class="tab-label" data-i18n="ui.settings.tab_av">A/V</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-gameplay" type="button">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-gameplay"></div>
-                                    <span class="tab-label" data-i18n="ui.settings.tab_game">Game</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-controls" type="button">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-controls"></div>
-                                    <span class="tab-label" data-i18n="ui.settings.tab_controls">Controls</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-info" type="button">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-info"></div>
-                                    <span class="tab-label" data-i18n="ui.settings.tab_info">Info</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-data" type="button">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-data"></div>
-                                    <span class="tab-label" data-i18n="ui.settings.tab_data">Data</span>
-                                </button>
-                            </li>
-                        </ul>
+                        <div class="nav-tabs-scroller">
+                            <ul class="nav nav-tabs border-0 w-100" id="settingsTabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-av" type="button">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-av"></div>
+                                        <span class="tab-label" data-i18n="ui.settings.tab_av">A/V</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-gameplay" type="button">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-gameplay"></div>
+                                        <span class="tab-label" data-i18n="ui.settings.tab_game">Game</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-controls" type="button">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-controls"></div>
+                                        <span class="tab-label" data-i18n="ui.settings.tab_controls">Controls</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-info" type="button">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-info"></div>
+                                        <span class="tab-label" data-i18n="ui.settings.tab_info">Info</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-settings-data" type="button">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-data"></div>
+                                        <span class="tab-label" data-i18n="ui.settings.tab_data">Data</span>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
                         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                     </div>
                     <div class="modal-body bg-paper p-0">
@@ -740,26 +744,28 @@
             <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
                 <div class="modal-content card-retro">
                     <div class="modal-header bg-retro-dark text-white pt-2 pb-0">
-                        <ul class="nav nav-tabs border-0 w-100" id="logTabs" role="tablist">
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link active text-white uppercase-tracking small fw-bold" id="tank-tab" data-bs-toggle="tab" data-bs-target="#tab-tank" type="button">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-tank"></div>
-                                    <span class="tab-label" data-i18n="ui.inventory.tab_tank">Tank</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" id="activity-tab" data-bs-toggle="tab" data-bs-target="#tab-activity" type="button">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-logs"></div>
-                                    <span class="tab-label" data-i18n="ui.inventory.tab_logs">Logs</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" id="chart-tab" data-bs-toggle="tab" data-bs-target="#tab-chart" type="button">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-chart"></div>
-                                    <span class="tab-label" data-i18n="ui.inventory.tab_chart">Chart</span>
-                                </button>
-                            </li>
-                        </ul>
+                        <div class="nav-tabs-scroller">
+                            <ul class="nav nav-tabs border-0 w-100" id="logTabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active text-white uppercase-tracking small fw-bold" id="tank-tab" data-bs-toggle="tab" data-bs-target="#tab-tank" type="button">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-tank"></div>
+                                        <span class="tab-label" data-i18n="ui.inventory.tab_tank">Tank</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" id="activity-tab" data-bs-toggle="tab" data-bs-target="#tab-activity" type="button">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-logs"></div>
+                                        <span class="tab-label" data-i18n="ui.inventory.tab_logs">Logs</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" id="chart-tab" data-bs-toggle="tab" data-bs-target="#tab-chart" type="button">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-chart"></div>
+                                        <span class="tab-label" data-i18n="ui.inventory.tab_chart">Chart</span>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
                         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                     </div>
                     <div class="modal-body bg-paper p-0">
@@ -1049,38 +1055,40 @@
             <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-xl">
                 <div class="modal-content card-retro">
                     <div class="modal-header bg-retro-dark text-white pt-2 pb-0">
-                        <ul class="nav nav-tabs border-0 w-100" id="playerTabs" role="tablist">
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link active text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-stats" type="button" role="tab" aria-selected="true">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-file"></div>
-                                    <span class="tab-label" data-i18n="ui.profile.tab_file">File</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-dex" type="button" role="tab">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-dex"></div>
-                                    <span class="tab-label" data-i18n="ui.profile.tab_dex">Dex</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-records" type="button" role="tab">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-records"></div>
-                                    <span class="tab-label" data-i18n="ui.profile.tab_kpis">KPIs</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-pins" type="button" role="tab">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-pins"></div>
-                                    <span class="tab-label" data-i18n="ui.profile.tab_pins">Pins</span>
-                                </button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                                <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-themes" type="button" role="tab">
-                                    <div class="ui-svg-nav tab-icon" id="tab-icon-themes"></div>
-                                    <span class="tab-label" data-i18n="ui.profile.tab_themes">Themes</span>
-                                </button>
-                            </li>
-                        </ul>
+                        <div class="nav-tabs-scroller">
+                            <ul class="nav nav-tabs border-0 w-100" id="playerTabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-stats" type="button" role="tab" aria-selected="true">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-file"></div>
+                                        <span class="tab-label" data-i18n="ui.profile.tab_file">File</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-dex" type="button" role="tab">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-dex"></div>
+                                        <span class="tab-label" data-i18n="ui.profile.tab_dex">Dex</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-records" type="button" role="tab">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-records"></div>
+                                        <span class="tab-label" data-i18n="ui.profile.tab_kpis">KPIs</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-pins" type="button" role="tab">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-pins"></div>
+                                        <span class="tab-label" data-i18n="ui.profile.tab_pins">Pins</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link text-white uppercase-tracking small fw-bold" data-bs-toggle="tab" data-bs-target="#tab-profile-themes" type="button" role="tab">
+                                        <div class="ui-svg-nav tab-icon" id="tab-icon-themes"></div>
+                                        <span class="tab-label" data-i18n="ui.profile.tab_themes">Themes</span>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
                         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close" data-i18n-aria-label="ui.common.close"></button>
                     </div>
                     <div class="modal-body bg-paper p-0">
@@ -1127,7 +1135,7 @@
                     <h4 class="fw-bold mb-3 uppercase-tracking text-ink" data-i18n="ui.settings.erase_title">Erase Data?</h4>
                     <p class="mb-4 text-ink" data-i18n="ui.settings.erase_body">This will erase ALL saved data: stats, DEXENDIUM discoveries, pinned Finbreds, settings, and tutorial progress. Consider exporting your profile first.</p>
                     <div class="d-flex gap-2">
-                        <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="cancelClearStorage" data-i18n="ui.common.no_cancel">No, Cancel</button>
+                        <button class="btn btn-retro-secondary flex-grow-1 fw-bold" data-action="cancelClearStorage" data-i18n="ui.common.nevermind">Nevermind</button>
                         <button class="btn btn-retro-danger flex-grow-1 fw-bold" data-action="executeClearStorage" data-i18n="ui.settings.erase_confirm">Yes, Wipe It</button>
                     </div>
                 </div>
@@ -1350,7 +1358,7 @@
         <script src="vendors/chart.umd.min.js"></script>
         <script src="vendors/howler.min.js"></script>
         <script src="vendors/ZzFXMicro.min.js"></script>
-        <script src="finbred.min.js?v=1796402847606"></script>
+        <script src="finbred.min.js?v=1796469669957"></script>
         <script>
             if ("serviceWorker" in navigator) {
                 window.addEventListener("load", () => {
