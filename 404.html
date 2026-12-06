@@ -7,16 +7,39 @@
         // GitHub Pages SPA fallback: rewrite path-based URLs to query params.
         // Seed paths (/123456) -> /?seed=123456
         // Scenario paths (/tutorial) -> /?scenario=tutorial
-        // NOTE (CODE_04): Seed format (6-digit integer) is hardcoded here because
-        // 404.html is a standalone file with no access to ES modules or GAME_CONFIG.
-        // If GAME_CONFIG.SEED.MIN/MAX ever change, update the regex below to match.
+        // FVD replay paths (/fvd/<replayCode>) -> /?fvd=<replayCode>
+        // NOTE (CODE_04): Seed format (6-digit integer) and replay URL param/length ceiling
+        // (GAME_CONFIG.REPLAY.URL_PARAM = "fvd", RUN_HISTORY_BOUNDS.MAX_REPLAY_CODE_LENGTH = 4096)
+        // are hardcoded here because 404.html is a standalone file with no access to ES modules.
+        // Keep in sync with finbred.config.js if any of these bounds change.
         (function () {
-            var path = window.location.pathname.replace(/^\//, '');
-            if (/^\d{6}$/.test(path)) {
-                window.location.replace('/?seed=' + path);
-            } else if (/^[a-z]+$/.test(path)) {
-                window.location.replace('/?scenario=' + path);
-            } else {
+            try {
+                var path = (window.location.pathname || '').replace(/^\/+/, '');
+                var hash = window.location.hash || '';
+                var params = new URLSearchParams(window.location.search || '');
+                var fvdMatch = /^fvd\/([^/]+)\/?$/i.exec(path);
+                if (/^\d{6}$/.test(path)) {
+                    params.set('seed', path);
+                } else if (fvdMatch) {
+                    var rawCode = fvdMatch[1];
+                    try {
+                        rawCode = decodeURIComponent(rawCode);
+                    } catch (e) {
+                        // Preserve raw segment if percent-encoding is malformed
+                    }
+                    var cleanCode = rawCode.trim().slice(0, 4097);
+                    params.delete('seed');
+                    params.delete('scenario');
+                    params.set('fvd', cleanCode);
+                } else if (/^[a-z]+$/.test(path)) {
+                    params.set('scenario', path);
+                } else {
+                    window.location.replace('/');
+                    return;
+                }
+                var qs = params.toString();
+                window.location.replace('/' + (qs ? '?' + qs : '') + hash);
+            } catch (e) {
                 window.location.replace('/');
             }
         })();
