@@ -2,7 +2,7 @@
     "id": "./",
     "name": "Finbred",
     "short_name": "Finbred",
-    "description": "A browser-based roguelike deck-builder. Draft fish, splice mutants, and survive ammonia crashes to collect Omega Fish before Day 30.",
+    "description": "A roguelike deck-builder. Push your luck splicing cursed mutants to survive corporate lab audits.",
     "lang": "en",
     "dir": "ltr",
     "start_url": "./",

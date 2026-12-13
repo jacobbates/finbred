@@ -1,6 +1,6 @@
 # Finbred
 
-> Finbred is a deckbuilding strategy game where your cards are mutated aquatic assets being drawn into a volatile containment tank.
+> Finbred is a roguelike deck-builder. Push your luck splicing cursed mutants to survive corporate lab audits.
 
 ---
 
