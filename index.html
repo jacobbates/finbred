@@ -64,11 +64,11 @@
             }
         </script>
 
-    <link rel="preload" href="finbred.min.js?v=1797159618415" as="script" />
+    <link rel="preload" href="finbred.min.js?v=1797221908580" as="script" />
 
     <link rel="stylesheet" href="vendors/bootstrap.min.css" />
 
-    <link rel="stylesheet" href="finbred.min.css?v=1797159618415" />
+    <link rel="stylesheet" href="finbred.min.css?v=1797221908580" />
 </head>
 
 <body class="bg-ink">
@@ -380,6 +380,16 @@
                             </div>
 
                             <div class="stats-right">
+                                <div id="stat-omega" class="stat-item omega-stat-hide text-ink"
+                                    data-tooltip-title="Omega Fish in Tank"
+                                    data-i18n-tooltip-title="ui.hud.omega_in_tank_title"
+                                    data-tooltip="Bioscan the required number of Omega Fish into the tank on the same day to achieve victory."
+                                    data-i18n-tooltip="ui.shop.omega_in_bucket_tooltip">
+                                    <div id="stat-omega-icon" class="ui-svg-inline"></div>
+                                    <span data-ui="omega">0</span>
+                                    <span class="slash">/</span>
+                                    <span data-ui="max-omega">3</span>
+                                </div>
                                 <div id="stat-capacity" class="stat-item text-ink" data-tooltip-title="Tank Capacity"
                                     data-i18n-tooltip-title="ui.hud.tank_capacity_title"
                                     data-tooltip="Expand to increase the max number of fish your tank can hold."
@@ -720,6 +730,13 @@
                             <div class="text-muted small font-monospace mt-2 mb-3" data-i18n="ui.settings.crt_desc">
                                 Applies a
                                 retro scanline overlay effect</div>
+                            <div class="form-check form-switch mt-3">
+                                <input class="form-check-input" type="checkbox" id="input-reduce-shake-toggle" />
+                                <label class="form-check-label text-ink fw-semibold" for="input-reduce-shake-toggle"
+                                    data-i18n="ui.settings.reduce_screen_shake">Reduce Screen Shake</label>
+                            </div>
+                            <div class="text-muted small font-monospace mt-2 mb-3"
+                                data-i18n="ui.settings.reduce_screen_shake_desc">Disables full-screen tank and window shake effects.</div>
                             <div id="settings-desktop-section">
                                 <div class="settings-heading mt-4 settings-bezel-row"
                                     data-i18n="ui.settings.heading_desktop">Desktop</div>
@@ -1701,7 +1718,7 @@
     <div class="crt-overlay"></div>
 
     <div id="toast-container" class="position-fixed p-3 d-flex flex-column justify-content-end"
-        style="z-index: 1050; height: auto; max-height: 50vh; width: 100%; max-width: 350px; pointer-events: none">
+        style="height: auto; max-height: 50vh; width: 100%; max-width: 350px; pointer-events: none">
     </div>
 
     <div id="game-tooltip"></div>
@@ -1823,7 +1840,7 @@
     <script src="vendors/chart.umd.min.js"></script>
     <script src="vendors/howler.min.js"></script>
     <script src="vendors/ZzFXMicro.min.js"></script>
-        <script src="finbred.min.js?v=1797159618415"></script>
+        <script src="finbred.min.js?v=1797221908580"></script>
         <script>
             if ("serviceWorker" in navigator) {
                 window.addEventListener("load", () => {
