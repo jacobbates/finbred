@@ -64,11 +64,11 @@
             }
         </script>
 
-    <link rel="preload" href="finbred.min.js?v=1797221908580" as="script" />
+    <link rel="preload" href="finbred.min.js?v=1797421332910" as="script" />
 
     <link rel="stylesheet" href="vendors/bootstrap.min.css" />
 
-    <link rel="stylesheet" href="finbred.min.css?v=1797221908580" />
+    <link rel="stylesheet" href="finbred.min.css?v=1797421332910" />
 </head>
 
 <body class="bg-ink">
@@ -219,10 +219,14 @@
                                     <label for="input-seed" class="form-label fw-bold text-ink small uppercase-tracking"
                                         data-i18n="ui.setup.enter_seed">Enter Seed</label>
                                     <div class="d-flex gap-2 align-items-stretch">
-                                        <div class="retro-select-wrapper flex-grow-1">
+                                        <div id="seed-input-mask-wrap"
+                                            class="retro-select-wrapper seed-input-masked-wrap flex-grow-1">
                                             <input type="number" id="input-seed"
                                                 class="retro-select fw-bold font-monospace text-center" min="100000"
                                                 max="999999" placeholder="000000" />
+                                            <span id="input-seed-mask-overlay"
+                                                class="seed-input-mask-overlay font-monospace fw-bold"
+                                                aria-hidden="true">••••••</span>
                                         </div>
                                         <button id="btn-dice-seed"
                                             class="btn btn-retro-info d-flex align-items-center justify-content-center"
@@ -854,11 +858,21 @@
                                 <div class="form-check form-switch mt-2">
                                     <input class="form-check-input" type="checkbox" id="input-seed-overlay-toggle" />
                                     <label class="form-check-label text-ink fw-semibold" for="input-seed-overlay-toggle"
-                                        data-i18n="ui.settings.streamer_hide_seed">Hide Run Seed # in Header</label>
+                                        data-i18n="ui.settings.streamer_hide_seed">Hide Run Seed Visibility</label>
+                                </div>
+                                <div class="text-muted small font-monospace mb-3"
+                                    data-i18n="ui.settings.streamer_hide_seed_desc">Masks Run Seed and Origin Seed
+                                    numbers across headers, logs, setup, history, and summaries.</div>
+                                <div class="form-check form-switch mt-2">
+                                    <input class="form-check-input" type="checkbox"
+                                        id="input-streamer-anon-urls-toggle" checked />
+                                    <label class="form-check-label text-ink fw-semibold"
+                                        for="input-streamer-anon-urls-toggle"
+                                        data-i18n="ui.settings.streamer_anon_urls">Anonymize Replay URLs</label>
                                 </div>
                                 <div class="text-muted small font-monospace mb-2"
-                                    data-i18n="ui.settings.streamer_hide_seed_desc">Hides the current Seed number in the
-                                    header during a run.</div>
+                                    data-i18n="ui.settings.streamer_anon_urls_desc">Removes player name, avatar, and ID
+                                    from newly copied FVD replay links while preserving local history.</div>
                             </div>
                         </div>
                         <div class="tab-pane fade p-3" id="tab-settings-controls">
@@ -1104,6 +1118,13 @@
                                     <span class="tab-label" data-i18n="ui.inventory.tab_chart">Chart</span>
                                 </button>
                             </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link text-white uppercase-tracking small fw-bold" id="share-tab"
+                                    data-bs-toggle="tab" data-bs-target="#tab-share" type="button">
+                                    <div class="ui-svg-nav tab-icon" id="tab-icon-share"></div>
+                                    <span class="tab-label" data-i18n="ui.inventory.tab_share">Share</span>
+                                </button>
+                            </li>
                         </ul>
                     </div>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
@@ -1135,30 +1156,8 @@
                             <div id="inventory-grid"></div>
                         </div>
                         <div class="tab-pane fade p-0" id="tab-activity">
-                            <div class="d-flex justify-content-between align-items-center p-2 mb-0">
-                                <h6 class="modal-title font-monospace fw-bold px-2">
-                                    <span data-i18n="ui.setup.label_mode">Mode:</span>
-                                    <span id="inventory-mode" class="text-info"></span>
-                                    <br />
-                                    <span data-i18n="ui.setup.label_seed">Seed:</span>
-                                    <span id="inventory-seed" class="text-info">000000</span>
-                                </h6>
-                                <div class="d-flex gap-2">
-                                    <button class="btn btn-retro-info btn-sm d-flex align-items-center gap-2"
-                                        data-action="copyURL">
-                                        <div id="btn-copy-url-icon" class="ui-svg-mini"></div>
-                                        <span data-i18n="ui.inventory.copy_url">COPY URL</span>
-                                    </button>
-                                    <button id="btn-copy-seed"
-                                        class="btn btn-retro-info btn-sm d-flex align-items-center gap-2"
-                                        data-action="copySeed">
-                                        <div id="btn-copy-seed-icon" class="ui-svg-mini"></div>
-                                        <span data-i18n="ui.inventory.copy_seed">COPY SEED</span>
-                                    </button>
-                                </div>
-                            </div>
-                            <div id="activity-window" class="font-monospace p-3 text-ink small border-top-ink"
-                                style="height: 400px; overflow-y: auto; white-space: pre-wrap; background: rgba(0, 0, 0, 0.03)">
+                            <div id="activity-window" class="font-monospace p-3 text-ink small"
+                                style="height: 440px; overflow-y: auto; white-space: pre-wrap; background: rgba(0, 0, 0, 0.03)">
                             </div>
                             <div class="p-2 border-top-ink bg-paper d-flex justify-content-end gap-2">
                                 <button class="btn btn-retro-accent btn-sm d-flex align-items-center gap-2"
@@ -1175,6 +1174,112 @@
                         </div>
                         <div class="tab-pane fade p-0" id="tab-chart">
                             <canvas id="run-chart" class="font-monospace m-0 text-ink small"></canvas>
+                        </div>
+                        <div class="tab-pane fade p-0" id="tab-share">
+                            <div class="p-3">
+                                <div id="share-seed-disabled-note"
+                                    class="share-status-banner font-monospace small mb-3 d-none"
+                                    data-i18n="ui.share.note_sandlab">Seed and FVD Replay Reels unavailable for Sand-Lab mode.</div>
+
+                                <div id="share-sequence-section" class="share-section mb-3">
+                                    <small class="share-section-heading font-monospace d-block mb-1"
+                                        data-i18n="ui.share.sequence_heading">Run Sequence Data</small>
+                                    <div id="share-sequence-card"
+                                        class="share-sequence-card bg-graph border-theme-accent shadow-hard">
+                                        <div class="share-seed-row">
+                                            <div class="share-seed-meta font-monospace">
+                                                <span class="share-seed-label small uppercase-tracking"
+                                                    data-i18n="ui.share.seed_label">Seed:</span>
+                                                <span id="share-run-seed-val"
+                                                    class="share-seed-val fw-bold text-theme-light">#000000</span>
+                                            </div>
+                                            <button id="btn-share-copy-seed"
+                                                class="btn btn-retro-secondary btn-sm share-copy-btn d-flex align-items-center gap-1"
+                                                data-action="copyShareSeed">
+                                                <div id="btn-share-copy-seed-icon" class="ui-svg-mini"></div>
+                                                <span data-i18n="ui.share.copy">Copy</span>
+                                            </button>
+                                        </div>
+                                        <div id="share-origin-seed-row" class="share-seed-row share-seed-row--origin d-none">
+                                            <div class="share-seed-meta font-monospace">
+                                                <span class="share-seed-label small uppercase-tracking"
+                                                    data-i18n="ui.share.origin_seed_label">Origin Seed:</span>
+                                                <span id="share-origin-seed-val"
+                                                    class="share-seed-val fw-bold text-theme-light">#000000</span>
+                                            </div>
+                                            <button id="btn-share-copy-origin"
+                                                class="btn btn-retro-secondary btn-sm share-copy-btn d-flex align-items-center gap-1"
+                                                data-action="copyShareOriginSeed">
+                                                <div id="btn-share-copy-origin-icon" class="ui-svg-mini"></div>
+                                                <span data-i18n="ui.share.copy">Copy</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div id="share-links-section" class="share-section">
+                                    <small class="share-section-heading font-monospace d-block mb-1"
+                                        data-i18n="ui.share.links_heading">Spammable Share Links</small>
+                                    <div id="share-links-card" class="share-card">
+                                        <div id="share-run-seed-card" class="share-url-group">
+                                            <label class="share-field-label font-monospace uppercase-tracking"
+                                                for="share-run-seed-url-preview"
+                                                data-i18n="ui.share.run_seed_url_label">Run Seed URL</label>
+                                            <div class="share-url-row">
+                                                <input id="share-run-seed-url-preview" type="text" readonly tabindex="-1"
+                                                    class="share-url-input font-monospace" />
+                                                <button id="btn-share-copy-seed-url"
+                                                    class="btn btn-retro-primary btn-sm share-copy-btn d-flex align-items-center gap-1"
+                                                    data-action="copyShareSeedUrl">
+                                                    <div id="btn-share-copy-seed-url-icon" class="ui-svg-mini"></div>
+                                                    <span data-i18n="ui.share.copy">Copy</span>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <div id="share-origin-seed-card" class="share-url-group d-none">
+                                            <label class="share-field-label font-monospace uppercase-tracking"
+                                                for="share-origin-seed-url-preview"
+                                                data-i18n="ui.share.origin_seed_url_label">Origin Seed URL</label>
+                                            <div class="share-url-row">
+                                                <input id="share-origin-seed-url-preview" type="text" readonly tabindex="-1"
+                                                    class="share-url-input font-monospace" />
+                                                <button id="btn-share-copy-origin-url"
+                                                    class="btn btn-retro-primary btn-sm share-copy-btn d-flex align-items-center gap-1"
+                                                    data-action="copyShareOriginUrl">
+                                                    <div id="btn-share-copy-origin-url-icon" class="ui-svg-mini"></div>
+                                                    <span data-i18n="ui.share.copy">Copy</span>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <div id="share-fvd-card" class="share-url-group">
+                                            <label class="share-field-label font-monospace uppercase-tracking"
+                                                for="share-fvd-url-preview"
+                                                data-i18n="ui.share.replay_url_label">Replay URL</label>
+                                            <div class="share-url-row">
+                                                <input id="share-fvd-url-preview" type="text" readonly tabindex="-1"
+                                                    class="share-url-input font-monospace" />
+                                                <button id="btn-share-copy-fvd"
+                                                    class="btn btn-retro-primary btn-sm share-copy-btn d-flex align-items-center gap-1 fw-bold"
+                                                    data-action="copyShareFvdUrl">
+                                                    <div id="btn-share-copy-fvd-icon" class="ui-svg-mini"></div>
+                                                    <span data-i18n="ui.share.copy">Copy</span>
+                                                </button>
+                                            </div>
+                                            <div id="share-fvd-note" class="share-fvd-hint font-monospace d-none"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="share-reopen-summary-wrap"
+                                class="p-2 px-3 border-top-ink bg-paper d-flex justify-content-start d-none">
+                                <button id="btn-share-view-run-summary"
+                                    class="btn btn-retro-secondary btn-sm fw-bold d-inline-flex align-items-center gap-2"
+                                    data-action="reopenRunSummaryFromShare">
+                                    <div id="btn-share-view-run-summary-icon" class="ui-svg-mini"></div>
+                                    <span data-i18n="ui.share.view_run_summary">View Run Report</span>
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1207,7 +1312,6 @@
                 </div>
                 <div class="modal-body bg-paper">
                     <div id="summary-crash-alert"></div>
-                    <div id="summary-alert"></div>
                     <div id="summary-sections">
                         <div id="summary-eod-heading" class="summary-section-heading"
                             data-i18n="ui.summary.eod_earnings">EOD Earnings</div>
@@ -1227,6 +1331,87 @@
                 </div>
                 <div class="modal-footer bg-paper border-top-ink">
                     <div id="summary-footer-actions" class="w-100 d-flex gap-2 justify-content-end"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal-run-summary" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+        aria-labelledby="run-summary-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered run-summary-dialog">
+            <div class="modal-content card-retro run-summary-content">
+                <div class="modal-header uppercase-tracking bg-retro-dark text-white">
+                    <h5 class="modal-title d-flex align-items-center">
+                        <div id="modal-run-summary-icon" class="me-2 ui-svg-inline"></div>
+                        <span data-i18n="ui.run_summary.modal_title">Run Report</span>
+                    </h5>
+                    <span id="run-summary-seed-pill"
+                        class="run-summary-header-seed font-monospace fw-bold ms-auto"></span>
+                </div>
+                <div id="run-summary-hero" class="run-summary-hero">
+                    <div class="run-summary-meta-strip">
+                        <div class="run-summary-operator">
+                            <div id="run-summary-operator-avatar" class="run-summary-operator-avatar"></div>
+                            <span id="run-summary-operator-name"
+                                class="run-summary-operator-name font-monospace fw-bold"></span>
+                        </div>
+                        <div id="run-summary-context-pills" class="run-summary-pills"></div>
+                    </div>
+                </div>
+                <div class="modal-body bg-paper run-summary-body">
+                    <div id="run-summary-banner" class="run-summary-banner-row">
+                        <div class="run-summary-typer">
+                            <div id="run-summary-banner-icon" class="ui-svg-inline run-summary-banner-icon"></div>
+                            <h4 class="run-summary-title uppercase-tracking m-0">
+                                <span id="run-summary-title" class="run-summary-title-ghost"></span>
+                                <span id="run-summary-title-typer" class="run-summary-title-typer"
+                                    aria-hidden="true"></span>
+                            </h4>
+                        </div>
+                    </div>
+                    <div class="run-summary-section">
+                        <div class="run-summary-section-head">
+                            <span class="summary-section-heading run-summary-section-title m-0 border-0 pb-0">
+                                <span id="run-summary-section-omegas-icon" class="run-summary-section-icon"></span>
+                                <span data-i18n="ui.run_summary.section_omegas">Final Omegas</span>
+                            </span>
+                            <span id="run-summary-omega-count"
+                                class="run-summary-quota-pill font-monospace fw-bold"></span>
+                        </div>
+                        <div id="run-summary-compliance-extra" class="run-summary-compliance-extra d-none"></div>
+                        <div id="run-summary-omega-strip" class="run-summary-omega-strip"></div>
+                    </div>
+                    <div class="run-summary-section">
+                        <div class="run-summary-section-head">
+                            <span class="summary-section-heading run-summary-section-title m-0 border-0 pb-0">
+                                <span id="run-summary-section-mvps-icon" class="run-summary-section-icon"></span>
+                                <span data-i18n="ui.run_summary.section_mvps">MVP Specimens</span>
+                            </span>
+                        </div>
+                        <div id="run-summary-mvp-strip" class="run-summary-mvp-strip"></div>
+                    </div>
+                    <div class="run-summary-section mb-0">
+                        <div class="run-summary-section-head">
+                            <span class="summary-section-heading run-summary-section-title m-0 border-0 pb-0">
+                                <span id="run-summary-section-stats-icon" class="run-summary-section-icon"></span>
+                                <span data-i18n="ui.run_summary.section_stats">Run Stats</span>
+                            </span>
+                        </div>
+                        <div id="run-summary-kpi-grid" class="run-summary-kpi-grid"></div>
+                    </div>
+                </div>
+                <div class="modal-footer bg-paper border-top-ink run-summary-footer">
+                    <button id="btn-run-summary-view-tank"
+                        class="btn btn-retro-secondary fw-bold px-4 d-flex align-items-center justify-content-center"
+                        data-action="dismissRunSummary">
+                        <span data-i18n="ui.common.dismiss">Dismiss</span>
+                    </button>
+                    <button id="btn-run-summary-copy-fvd"
+                        class="btn btn-retro-primary fw-bold px-4 d-flex align-items-center justify-content-center gap-2"
+                        data-action="copyRunSummaryReplay">
+                        <div id="btn-run-summary-share-icon" class="ui-svg-mini"></div>
+                        <span data-i18n="ui.run_summary.copy_replay">Copy Replay</span>
+                    </button>
                 </div>
             </div>
         </div>
@@ -1625,20 +1810,38 @@
         </div>
     </div>
 
-    <div class="modal" id="modal-replay-outdated" tabindex="-1" data-bs-backdrop="static">
+    <div class="modal" id="modal-replay-summary" tabindex="-1" aria-labelledby="modal-replay-summary-title">
         <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content card-retro text-center p-4">
-                <div class="mb-3 d-flex justify-content-center">
-                    <div id="modal-replay-outdated-icon" class="ui-svg-large text-ui-accent"></div>
+            <div class="modal-content card-retro">
+                <div class="modal-header uppercase-tracking bg-retro-dark text-white">
+                    <h5 class="modal-title d-flex align-items-center">
+                        <div id="modal-replay-summary-icon" class="me-2 ui-svg-inline replay-summary-header-icon"></div>
+                        <span id="modal-replay-summary-title" data-i18n="ui.replay_summary.valid_title">Replay Reel</span>
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" id="btn-close-replay-summary"
+                        data-bs-dismiss="modal" aria-label="Close" data-i18n-aria-label="ui.common.close"></button>
                 </div>
-                <h4 class="fw-bold mb-2 uppercase-tracking text-ink" data-i18n="ui.replay.outdated_title">Incompatible
-                    Replay Version</h4>
-                <p id="replay-outdated-subtitle" class="mb-3 text-ink small"></p>
-                <div id="replay-outdated-summary"
-                    class="text-start bg-retro-dark rounded p-3 mb-4 font-monospace small text-white"></div>
-                <div class="d-flex gap-2">
-                    <button id="btn-dismiss-replay-outdated" class="btn btn-retro-secondary flex-grow-1 fw-bold"
-                        data-action="dismissReplayOutdated" data-i18n="ui.common.dismiss">Dismiss</button>
+                <div class="modal-body bg-paper p-3">
+                    <p id="replay-summary-subtitle" class="mb-3 text-ink small d-none"></p>
+                    <div id="replay-summary-card"
+                        class="text-start bg-graph rounded p-3 font-monospace small text-white"></div>
+                </div>
+                <div id="replay-summary-footer" class="modal-footer bg-paper border-top-ink replay-summary-footer">
+                    <button id="btn-dismiss-replay-summary"
+                        class="btn btn-retro-secondary fw-bold px-4 d-none"
+                        data-action="dismissReplaySummary" data-i18n="ui.common.dismiss">Dismiss</button>
+                    <button id="btn-share-replay-summary"
+                        class="btn btn-retro-secondary fw-bold px-4 d-flex align-items-center justify-content-center gap-2 d-none"
+                        data-action="copyReplaySummaryUrl">
+                        <div id="btn-share-replay-summary-icon" class="ui-svg-mini"></div>
+                        <span data-i18n="ui.replay_summary.copy_url">Copy URL</span>
+                    </button>
+                    <button id="btn-view-replay-summary"
+                        class="btn btn-retro-primary fw-bold px-4 d-flex align-items-center justify-content-center gap-2 d-none"
+                        data-action="launchReplayFromSummary">
+                        <div id="btn-view-replay-summary-icon" class="ui-svg-mini"></div>
+                        <span data-i18n="ui.replay_summary.view_replay">View Replay</span>
+                    </button>
                 </div>
             </div>
         </div>
@@ -1840,7 +2043,7 @@
     <script src="vendors/chart.umd.min.js"></script>
     <script src="vendors/howler.min.js"></script>
     <script src="vendors/ZzFXMicro.min.js"></script>
-        <script src="finbred.min.js?v=1797221908580"></script>
+        <script src="finbred.min.js?v=1797421332910"></script>
         <script>
             if ("serviceWorker" in navigator) {
                 window.addEventListener("load", () => {
