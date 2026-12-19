@@ -64,11 +64,11 @@
             }
         </script>
 
-    <link rel="preload" href="finbred.min.js?v=1797663489627" as="script" />
+    <link rel="preload" href="finbred.min.js?v=1797686493217" as="script" />
 
     <link rel="stylesheet" href="vendors/bootstrap.min.css" />
 
-    <link rel="stylesheet" href="finbred.min.css?v=1797663489627" />
+    <link rel="stylesheet" href="finbred.min.css?v=1797686493217" />
 </head>
 
 <body class="bg-ink">
@@ -453,8 +453,7 @@
                                     </div>
                                 </div>
                                 <div id="target-overlay" class="d-none">
-                                    <div class="target-msg mb-3 shadow-hard" data-i18n="ui.hud.select_a_fish">SELECT A
-                                        FISH</div>
+                                    <div class="target-msg tank-alert-line tank-alert-neutral" data-i18n="ui.hud.select_a_fish">TARGET A FISH</div>
                                 </div>
                                 <div id="tank-focus-reticle" class="tank-focus-reticle d-none" aria-hidden="true">
                                     <div class="tank-focus-box">
@@ -1075,14 +1074,15 @@
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content card-retro">
                 <div class="modal-header bg-retro-dark text-white">
-                    <h5 class="modal-title fw-bold uppercase-tracking" data-id="info-name">Fish Name</h5>
+                    <h5 class="modal-title fw-bold uppercase-tracking" data-id="info-title">Fish Name</h5>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                 </div>
                 <div class="modal-body bg-paper text-center">
-                    <div class="mb-3 d-flex justify-content-center">
+                    <div class="mb-2 d-flex justify-content-center">
                         <div data-id="info-icon"></div>
                     </div>
-                    <p data-id="info-desc" class="lead mb-2 text-ink">Description</p>
+                    <h5 class="fw-bold uppercase-tracking text-ink mb-1" data-id="info-name">Fish Name</h5>
+                    <p data-id="info-desc" class="lead mb-3 text-ink">Description</p>
                     <div class="stats-row-box mb-3" data-id="info-stats"></div>
                     <div data-id="info-traits" class="mb-3 text-start"></div>
                     <div id="info-action-area" class="d-flex flex-column gap-2 mt-3 border-top-ink pt-3 d-none"></div>
@@ -1301,7 +1301,7 @@
         </div>
     </div>
 
-    <div class="modal fade" id="modal-summary" data-bs-backdrop="static" tabindex="-1">
+    <div class="modal" id="modal-summary" data-bs-backdrop="static" tabindex="-1">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content card-retro">
                 <div class="modal-header bg-retro-dark text-white">
@@ -1336,7 +1336,7 @@
         </div>
     </div>
 
-    <div class="modal fade" id="modal-run-summary" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    <div class="modal" id="modal-run-summary" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
         aria-labelledby="run-summary-title" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered run-summary-dialog">
             <div class="modal-content card-retro run-summary-content">
@@ -1406,11 +1406,11 @@
                         data-action="dismissRunSummary">
                         <span data-i18n="ui.common.dismiss">Dismiss</span>
                     </button>
-                    <button id="btn-run-summary-copy-fvd"
+                    <button id="btn-run-summary-share"
                         class="btn btn-retro-primary fw-bold px-4 d-flex align-items-center justify-content-center gap-2"
-                        data-action="copyRunSummaryReplay">
-                        <div id="btn-run-summary-share-icon" class="ui-svg-mini"></div>
-                        <span data-i18n="ui.run_summary.copy_replay">Copy Replay</span>
+                        data-action="shareRunFromSummary">
+                        <div id="btn-run-summary-share-icon" class="ui-svg-inline"></div>
+                        <span data-i18n="ui.run_summary.share_run">Share Run</span>
                     </button>
                 </div>
             </div>
@@ -2043,7 +2043,7 @@
     <script src="vendors/chart.umd.min.js"></script>
     <script src="vendors/howler.min.js"></script>
     <script src="vendors/ZzFXMicro.min.js"></script>
-        <script src="finbred.min.js?v=1797663489627"></script>
+        <script src="finbred.min.js?v=1797686493217"></script>
         <script>
             if ("serviceWorker" in navigator) {
                 window.addEventListener("load", () => {
