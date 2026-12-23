@@ -64,11 +64,11 @@
             }
         </script>
 
-    <link rel="preload" href="finbred.min.js?v=1797934106174" as="script" />
+    <link rel="preload" href="finbred.min.js?v=1798028592499" as="script" />
 
     <link rel="stylesheet" href="vendors/bootstrap.min.css" />
 
-    <link rel="stylesheet" href="finbred.min.css?v=1797934106174" />
+    <link rel="stylesheet" href="finbred.min.css?v=1798028592499" />
 </head>
 
 <body class="bg-ink">
@@ -1460,6 +1460,11 @@
                             </div>
                         </div>
                     </div>
+                    <div id="shop-hatchery-banner" class="shop-hatchery-banner d-none" role="status" aria-live="polite">
+                        <div id="shop-hatchery-banner-icon" class="tip-icon-badge shop-hatchery-banner-icon" aria-hidden="true"></div>
+                        <span id="shop-hatchery-banner-text" class="shop-hatchery-banner-text"></span>
+                        <span class="shop-hatchery-banner-check" aria-hidden="true">&#10003;</span>
+                    </div>
                     <ul class="nav nav-tabs w-100" id="hatcheryTabs" role="tablist">
                         <li class="nav-item" role="presentation">
                             <button class="nav-link active uppercase-tracking small fw-bold" data-bs-toggle="tab"
@@ -1497,7 +1502,7 @@
                         <div class="tab-pane fade" id="tab-incubator">
                             <div class="d-flex justify-content-between align-items-center mb-2">
                                 <div class="fw-bold small uppercase-tracking text-ink"
-                                    data-i18n="ui.incubator.select_parents">Select Parents to Breed</div>
+                                    data-i18n="ui.incubator.select_parents">Select Parents to Splice</div>
                                 <button id="btn-incubator-odds" class="text-accent d-none" data-bs-toggle="popover"
                                     data-bs-trigger="focus" data-bs-placement="bottom" data-bs-html="true"
                                     title="Incubation Odds" data-i18n-title="ui.incubator.odds_title">
@@ -2044,7 +2049,7 @@
     <script src="vendors/chart.umd.min.js"></script>
     <script src="vendors/howler.min.js"></script>
     <script src="vendors/ZzFXMicro.min.js"></script>
-        <script src="finbred.min.js?v=1797934106174"></script>
+        <script src="finbred.min.js?v=1798028592499"></script>
         <script>
             if ("serviceWorker" in navigator) {
                 window.addEventListener("load", () => {
